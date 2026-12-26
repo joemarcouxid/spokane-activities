@@ -6,38 +6,8 @@ X-WR-CALNAME:🌲 Spokane Happenings – Plan Ahead
 X-WR-TIMEZONE:America/Los_Angeles
 REFRESH-INTERVAL;VALUE=DURATION:PT24H
 BEGIN:VEVENT
-UID:5ec69edd445a@wenatchee-activities
-DTSTAMP:20261225T185513Z
-DTSTART;VALUE=DATE:20261226
-DTEND;VALUE=DATE:20261227
-SUMMARY:A Magical Cirque Christmas (Touring)
-LOCATION:First Interstate Center for the Arts\, Spokane
-DESCRIPTION:Nearby AttractionsA Magical Cirque Christmas (Touring) has 4 upcoming events.Seatmaphttps://content.resale.ticketmaster.com/graphics/TMResale/2/VenueMaps/1996-0-0-1-INBPerformingArtsCenter71515.png\nhttps://allevents.in/spokane/a-magical-cirque-christmas-touring/210002929257740
-URL:https://allevents.in/spokane/a-magical-cirque-christmas-touring/210002929257740
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Get tickets: A Magical Cirque Christmas (Touring)
-TRIGGER:-P21D
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:98d4fe4ced4a@wenatchee-activities
-DTSTAMP:20261225T185513Z
-DTSTART:20261226T080000Z
-DTEND:20261226T100000Z
-SUMMARY:Gabriel Rutledge
-LOCATION:Spokane Comedy Club\, Spokane
-DESCRIPTION:$$29-$36.50 Gabriel Rutledge\nhttps://www.spokanecomedyclub.com/shows/373914
-URL:https://www.spokanecomedyclub.com/shows/373914
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Get tickets: Gabriel Rutledge
-TRIGGER:-P21D
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:c600cc658c08@wenatchee-activities
-DTSTAMP:20261225T185513Z
+DTSTAMP:20261226T174930Z
 DTSTART:20261227T020000Z
 DTEND:20261227T040000Z
 SUMMARY:A Magical Cirque Christmas
@@ -52,7 +22,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:879ef60608c0@wenatchee-activities
-DTSTAMP:20261225T185513Z
+DTSTAMP:20261226T174930Z
 DTSTART:20261227T020000Z
 DTEND:20261227T040000Z
 SUMMARY:Gabriel Rutledge: Don’t Read the Comments Tour
@@ -67,7 +37,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:19337fd2bcb9@wenatchee-activities
-DTSTAMP:20261225T185513Z
+DTSTAMP:20261226T174930Z
 DTSTART;VALUE=DATE:20261227
 DTEND;VALUE=DATE:20261228
 SUMMARY:Candy Cane Carnival at Kids Quest at Northern Quest
@@ -82,7 +52,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:3eee63eabed0@wenatchee-activities
-DTSTAMP:20261225T185513Z
+DTSTAMP:20261226T174930Z
 DTSTART;VALUE=DATE:20261227
 DTEND;VALUE=DATE:20261228
 SUMMARY:Gabriel Rutledge Tickets
@@ -97,7 +67,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:c735df3df366@wenatchee-activities
-DTSTAMP:20261225T185513Z
+DTSTAMP:20261226T174930Z
 DTSTART:20261227T080000Z
 DTEND:20261227T100000Z
 SUMMARY:Holiday Brunch at the Davenport Hotel
@@ -111,23 +81,8 @@ TRIGGER:-P21D
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:64c22aa2f82d@wenatchee-activities
-DTSTAMP:20261225T185513Z
-DTSTART:20261227T170000Z
-DTEND:20261227T210000Z
-SUMMARY:Holiday Brunch With Santa
-LOCATION:Davenport Historic Hotel\, Spokane
-DESCRIPTION:Celebrate the magic of the season with Spokane’s most acclaimed signature brunch buffet. Join us in the Davenport Hotel’s picturesque ballrooms as our top chefs pull out all the stops for a festive holiday culinary experience featuring lavish seafood displays\, carving stations\, fresh salads\,…\nhttps://www.facebook.com/events/34120326864280068/34120326910946730/?acontext=%7B%22event_action_history%22%3A[%7B%22mechanism%22%3A%22surface%22%2C%22surface%22%3A%22permalink%22%7D]%2C%22ref_notif_type%22%3Anull%7D
-URL:https://www.facebook.com/events/34120326864280068/34120326910946730/?acontext=%7B%22event_action_history%22%3A[%7B%22mechanism%22%3A%22surface%22%2C%22surface%22%3A%22permalink%22%7D]%2C%22ref_notif_type%22%3Anull%7D
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Get tickets: Holiday Brunch With Santa
-TRIGGER:-P21D
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:4f33d10a5993@wenatchee-activities
-DTSTAMP:20261225T185513Z
+DTSTAMP:20261226T174930Z
 DTSTART:20261228T020000Z
 DTEND:20261228T040000Z
 SUMMARY:Gabriel Rutledge: Don’t Read the Comments Tour
@@ -141,8 +96,23 @@ TRIGGER:-P21D
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:fd6144647892@wenatchee-activities
+DTSTAMP:20261226T174930Z
+DTSTART;VALUE=DATE:20261229
+DTEND;VALUE=DATE:20261230
+SUMMARY:Spokane Chiefs vs. Wenatchee Wild
+LOCATION:Numerica Veterans Arena\, Spokane
+DESCRIPTION:https://allevents.in/spokane/spokane-chiefs-vs-wenatchee-wild/210003127618280
+URL:https://allevents.in/spokane/spokane-chiefs-vs-wenatchee-wild/210003127618280
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Get tickets: Spokane Chiefs vs. Wenatchee Wild
+TRIGGER:-P21D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:bddb00869ab7@wenatchee-activities
-DTSTAMP:20261225T185513Z
+DTSTAMP:20261226T174930Z
 DTSTART:20261230T030000Z
 DTEND:20261230T050000Z
 SUMMARY:Chiefs Hockey VS Wenatchee Wild
@@ -157,7 +127,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:bae4460eb802@wenatchee-activities
-DTSTAMP:20261225T185513Z
+DTSTAMP:20261226T174930Z
 DTSTART:20261230T080000Z
 DTEND:20261230T100000Z
 SUMMARY:Holiday Supper
@@ -172,7 +142,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:41fe66f02504@wenatchee-activities
-DTSTAMP:20261225T185513Z
+DTSTAMP:20261226T174930Z
 DTSTART:20261231T030000Z
 DTEND:20261231T050000Z
 SUMMARY:Heather Shaw
@@ -187,7 +157,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2c3120160701@wenatchee-activities
-DTSTAMP:20261225T185513Z
+DTSTAMP:20261226T174930Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270102
 SUMMARY:12/31/26 - New Year’s Eve Latin Dancing at the Montvale & More -Spokane/CDA
@@ -202,7 +172,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:acbd8ff533f0@wenatchee-activities
-DTSTAMP:20261225T185513Z
+DTSTAMP:20261226T174930Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:2026 Premium Season Tickets Wait List
@@ -217,7 +187,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:a126d7f39b52@wenatchee-activities
-DTSTAMP:20261225T185513Z
+DTSTAMP:20261226T174930Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270102
 SUMMARY:2027 New Year's Eve at nYne Bar & Bistro
@@ -232,7 +202,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:955cde80ec42@wenatchee-activities
-DTSTAMP:20261225T185513Z
+DTSTAMP:20261226T174930Z
 DTSTART:20261231T080000Z
 DTEND:20261231T100000Z
 SUMMARY:John Caparulo
@@ -247,7 +217,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:d88a182d1896@wenatchee-activities
-DTSTAMP:20261225T185513Z
+DTSTAMP:20261226T174930Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:John Caparulo Tickets
@@ -262,7 +232,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:8821518e42a6@wenatchee-activities
-DTSTAMP:20261225T185513Z
+DTSTAMP:20261226T174930Z
 DTSTART:20261231T080000Z
 DTEND:20261231T100000Z
 SUMMARY:Midnight Oasis | New Year’s Eve at the Grand
@@ -277,7 +247,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:e8059243b035@wenatchee-activities
-DTSTAMP:20261225T185513Z
+DTSTAMP:20261226T174930Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270102
 SUMMARY:New Year's Eve - The Last Laugh of 2026!
@@ -292,7 +262,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:d90ad658b2b0@wenatchee-activities
-DTSTAMP:20261225T185513Z
+DTSTAMP:20261226T174930Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:New Year's Eve at Dave & Buster's - Tickets
@@ -307,7 +277,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:271d162af9e7@wenatchee-activities
-DTSTAMP:20261225T185513Z
+DTSTAMP:20261226T174930Z
 DTSTART:20261231T080000Z
 DTEND:20261231T100000Z
 SUMMARY:New Year’s Eve Ball
@@ -322,7 +292,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:a99b8d603cc3@wenatchee-activities
-DTSTAMP:20261225T185513Z
+DTSTAMP:20261226T174930Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:Q Year's Eve- Dance party in the Pavilion
@@ -337,7 +307,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:1d0ae601763b@wenatchee-activities
-DTSTAMP:20261225T185513Z
+DTSTAMP:20261226T174930Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270102
 SUMMARY:Spokane New Year's Eve Party 2027 | #1 NYE Bar Crawl | The Countdown Crawl
@@ -352,7 +322,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:0013e8aa73f5@wenatchee-activities
-DTSTAMP:20261225T185513Z
+DTSTAMP:20261226T174930Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:Spokane Symphony - New Year's Eve at Martin Woldson Theater at the Fox
@@ -366,38 +336,23 @@ TRIGGER:-P21D
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:f6a367782066@wenatchee-activities
-DTSTAMP:20261225T185513Z
-DTSTART:20270101T043000Z
-DTEND:20270101T053000Z
-SUMMARY:New Year’s Eve Fireworks Celebration
-LOCATION:Spokane
-DESCRIPTION:Ring in the New Year with your friends and family at Riverfront Park on Thursday\, December 31\, 2026. Fireworks will start at 9 p.m. for a family-friendly New Year’s Eve celebration! Pavilion Light Show Schedule Winter Light Show 4:30 – 10 p.m. NYE Fireworks Countdown: 8 – 9 p.m. (Fireworks begin at…\nhttps://my.spokanecity.org/riverfrontspokane/calendar/2026/12/31/new-years-eve-fireworks-celebration/
-URL:https://my.spokanecity.org/riverfrontspokane/calendar/2026/12/31/new-years-eve-fireworks-celebration/
+UID:c0830018e4b5@wenatchee-activities
+DTSTAMP:20261226T174930Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:Spokane Symphony: James Lowe - Beethoven's Ninth
+LOCATION:Martin Woldson Theatre At The Fox\, Spokane
+DESCRIPTION:https://happeningnext.com/event/spokane-symphony-james-lowe-beethovens-ninth-eid13twlcwics3
+URL:https://happeningnext.com/event/spokane-symphony-james-lowe-beethovens-ninth-eid13twlcwics3
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Get tickets: New Year’s Eve Fireworks Celebration
-TRIGGER:-P21D
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:8d0e206acc1d@wenatchee-activities
-DTSTAMP:20261225T185513Z
-DTSTART:20270101T050000Z
-DTEND:20270101T090000Z
-SUMMARY:Midnight Oasis | New Year’s Eve at the Grand
-LOCATION:Davenport Grand Hotel\, Spokane
-DESCRIPTION:Trade the winter chill for an evening inspired by the tropics\, where lush jungle influences\, exotic touches\, live music\, and midnight celebration come together under one roof. Midnight Oasis invites you to step into a world of vibrant energy and New Year’s Eve glamour at The Davenport Grand. Enjoy…\nhttps://www.davenporthotelcollection.com/experiences/?experienceId=midnight-oasis-new-year-s-eve-at-the-grand-d610c22f&amp\;fbclid=IwY2xjawVfNjFleHRuA2FlbQIxMABwZG9mAXNydGMGYXBwX2lkEDIyMjAzOTE3ODgyMDA4OTIAAR9eRf4F6i7l3mUzi3S7DlTCqqBv_D-37cdPhf1ruV6PKEogYdL94Ne3N84e6Q_aem_SlmSNMONf18dyUz0WlFvQQ
-URL:https://www.davenporthotelcollection.com/experiences/?experienceId=midnight-oasis-new-year-s-eve-at-the-grand-d610c22f&amp;fbclid=IwY2xjawVfNjFleHRuA2FlbQIxMABwZG9mAXNydGMGYXBwX2lkEDIyMjAzOTE3ODgyMDA4OTIAAR9eRf4F6i7l3mUzi3S7DlTCqqBv_D-37cdPhf1ruV6PKEogYdL94Ne3N84e6Q_aem_SlmSNMONf18dyUz0WlFvQQ
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Get tickets: Midnight Oasis | New Year’s Eve at the Grand
+DESCRIPTION:Get tickets: Spokane Symphony: James Lowe - Beethoven's Ninth
 TRIGGER:-P21D
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:122c180b7c87@wenatchee-activities
-DTSTAMP:20261225T185513Z
+DTSTAMP:20261226T174930Z
 DTSTART;VALUE=DATE:20270102
 DTEND;VALUE=DATE:20270227
 SUMMARY:Spokane Chiefs vs. Seattle Thunderbirds
@@ -412,7 +367,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:c8e0ae92fee2@wenatchee-activities
-DTSTAMP:20261225T185513Z
+DTSTAMP:20261226T174930Z
 DTSTART;VALUE=DATE:20270102
 DTEND;VALUE=DATE:20270103
 SUMMARY:Suspended Cocoon: New Year's Soundbath
@@ -427,7 +382,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:d713a359bead@wenatchee-activities
-DTSTAMP:20261225T185513Z
+DTSTAMP:20261226T174930Z
 DTSTART;VALUE=DATE:20270105
 DTEND;VALUE=DATE:20270106
 SUMMARY:Edmonton Oil Kings at Spokane Chiefs at Numerica Veterans Arena
@@ -441,23 +396,8 @@ TRIGGER:-P21D
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:f7b911faec72@wenatchee-activities
-DTSTAMP:20261225T185513Z
-DTSTART:20270106T014500Z
-DTEND:20270106T033000Z
-SUMMARY:Sushi 101: Nigiri and Maki Rolls with Reeva Martin
-LOCATION:The Kitchen Engine\, Spokane
-DESCRIPTION:$104 Discover the art of sushi in this hands-on beginner friendly class! Instructor Reeva is passionate about rolling sushi and food photography. She enjoys helping folks understand both the technique and visual artistry behind sushi. She will share simple plating tips so your sushi looks just as…\nhttps://classbento.com/sushi-101-nigiri-and-maki-rolls-with-reeva-martin-spokane?wtn=5cjh8ssf8us&amp\;sess=248862195
-URL:https://classbento.com/sushi-101-nigiri-and-maki-rolls-with-reeva-martin-spokane?wtn=5cjh8ssf8us&amp;sess=248862195
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Get tickets: Sushi 101: Nigiri and Maki Rolls with Reeva Martin
-TRIGGER:-P21D
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:e49098346e6a@wenatchee-activities
-DTSTAMP:20261225T185513Z
+DTSTAMP:20261226T174930Z
 DTSTART:20270106T033000Z
 DTEND:20270106T053000Z
 SUMMARY:Conjurer @ The Big Dipper
@@ -472,7 +412,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:9c22f9a1c022@wenatchee-activities
-DTSTAMP:20261225T185513Z
+DTSTAMP:20261226T174930Z
 DTSTART;VALUE=DATE:20270107
 DTEND;VALUE=DATE:20270108
 SUMMARY:Funny Funny Funny Joke Joke Joke - Jaci Terjeson - LIVE Stand-Up Comedy
@@ -487,7 +427,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:aaba7962a912@wenatchee-activities
-DTSTAMP:20261225T185513Z
+DTSTAMP:20261226T174930Z
 DTSTART:20270108T020000Z
 DTEND:20270108T040000Z
 SUMMARY:French Cider Night
@@ -502,7 +442,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:1deedbc6c9b2@wenatchee-activities
-DTSTAMP:20261225T185513Z
+DTSTAMP:20261226T174930Z
 DTSTART;VALUE=DATE:20270108
 DTEND;VALUE=DATE:20270109
 SUMMARY:Jon Tai in Road Signs
@@ -517,7 +457,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:8f4a0062e4ff@wenatchee-activities
-DTSTAMP:20261225T185513Z
+DTSTAMP:20261226T174930Z
 DTSTART;VALUE=DATE:20270108
 DTEND;VALUE=DATE:20270111
 SUMMARY:Spokane\, WA - Banff Mountain Film Festival
@@ -532,7 +472,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2eb08ae37e0c@wenatchee-activities
-DTSTAMP:20261225T185513Z
+DTSTAMP:20261226T174930Z
 DTSTART;VALUE=DATE:20270108
 DTEND;VALUE=DATE:20270109
 SUMMARY:The Jazz Room Spokane: New Orleans Tribute Tickets
@@ -547,7 +487,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:5f2ec6d4e9b3@wenatchee-activities
-DTSTAMP:20261225T185513Z
+DTSTAMP:20261226T174930Z
 DTSTART;VALUE=DATE:20270108
 DTEND;VALUE=DATE:20270109
 SUMMARY:The Jazz Room: A Journey to the Heart of New Orleans
@@ -561,23 +501,8 @@ TRIGGER:-P21D
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:5baa44858201@wenatchee-activities
-DTSTAMP:20261225T185513Z
-DTSTART:20270109T000000Z
-DTEND:20270109T050000Z
-SUMMARY:First Friday at Humble Abode Brewing Downtown
-LOCATION:Humble Abode Brewing\, Spokane
-DESCRIPTION:First Friday is a community event to celebrate the local arts and artists of Spokane. Join us for our first First Friday at our DOWNTOWN Humble Abode Brewing location. We are excited to begin 2027 with a “Clean Start”\, featuring a soap-making demo by Greencastle Soap and great food served up by…\nhttps://www.facebook.com/share/1Cgg6KsUnx/
-URL:https://www.facebook.com/share/1Cgg6KsUnx/
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Get tickets: First Friday at Humble Abode Brewing Downtown
-TRIGGER:-P21D
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:e9780b66283b@wenatchee-activities
-DTSTAMP:20261225T185513Z
+DTSTAMP:20261226T174930Z
 DTSTART:20270109T033000Z
 DTEND:20270109T053000Z
 SUMMARY:The Drowns @ The Big Dipper
@@ -592,12 +517,12 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:59ddf65d0d9d@wenatchee-activities
-DTSTAMP:20261225T185513Z
+DTSTAMP:20261226T174930Z
 DTSTART;VALUE=DATE:20270109
 DTEND;VALUE=DATE:20270110
 SUMMARY:A Threshold Awaits - From Fear to Love
 LOCATION:Compass Rose Healing Arts\, Spokane Valley
-DESCRIPTION:$120.29 \nhttps://allevents.in/spokane-valley/a-threshold-awaits-from-fear-to-love/100002005312902874
+DESCRIPTION:$120.29 Begin the new year with space to pause\, reconnect\, and explore the shift from fear to love and the freedom of living as your true self.About this Event✨ A Threshold Awaits: From Fear to Love\nhttps://allevents.in/spokane-valley/a-threshold-awaits-from-fear-to-love/100002005312902874
 URL:https://allevents.in/spokane-valley/a-threshold-awaits-from-fear-to-love/100002005312902874
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -607,7 +532,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:30239036cc67@wenatchee-activities
-DTSTAMP:20261225T185513Z
+DTSTAMP:20261226T174930Z
 DTSTART;VALUE=DATE:20270109
 DTEND;VALUE=DATE:20270110
 SUMMARY:POISE @ The Big Dipper
@@ -622,7 +547,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2146797f274a@wenatchee-activities
-DTSTAMP:20261225T185513Z
+DTSTAMP:20261226T174930Z
 DTSTART;VALUE=DATE:20270109
 DTEND;VALUE=DATE:20270110
 SUMMARY:Pokemon Trading Card Game League Cup Event at The Comic Book Shop Spokane Valley!
@@ -636,23 +561,8 @@ TRIGGER:-P21D
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:91038edbc045@wenatchee-activities
-DTSTAMP:20261225T185513Z
-DTSTART:20270110T014500Z
-DTEND:20270110T034500Z
-SUMMARY:Thai Cooking: Beloved Noodle Dishes with Angie Pitini
-LOCATION:The Kitchen Engine\, Spokane
-DESCRIPTION:$95.00 Discover the bold\, comforting\, and vibrant flavors of Thailand in this hands-on cooking class focused on beloved noodle dishes. Led by Thai-born Instructor Angelina Pitini\, this immersive experience will guide you through essential techniques and flavor balancing that define Thai cuisine. Perfect…\nhttps://classbento.com/thai-cooking-beloved-noodle-dishes-with-angie-pitini-spokane?wtn=5cjh8ssf8us&amp\;sess=248852722
-URL:https://classbento.com/thai-cooking-beloved-noodle-dishes-with-angie-pitini-spokane?wtn=5cjh8ssf8us&amp;sess=248852722
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Get tickets: Thai Cooking: Beloved Noodle Dishes with Angie Pitini
-TRIGGER:-P21D
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:6c35350de448@wenatchee-activities
-DTSTAMP:20261225T185513Z
+DTSTAMP:20261226T174930Z
 DTSTART:20270110T033000Z
 DTEND:20270110T053000Z
 SUMMARY:The Drowns @ The Big Dipper
@@ -667,7 +577,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:01d05c36d8fa@wenatchee-activities
-DTSTAMP:20261225T185513Z
+DTSTAMP:20261226T174930Z
 DTSTART:20270110T050000Z
 DTEND:20270110T070000Z
 SUMMARY:Shrek Rave @ District Bar
@@ -681,88 +591,13 @@ TRIGGER:-P21D
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:40fc1cb4c584@wenatchee-activities
-DTSTAMP:20261225T185513Z
-DTSTART:20270110T190000Z
-DTEND:20270110T210000Z
-SUMMARY:Pasta Making 101 with Jake Thompson
-LOCATION:The Kitchen Engine\, Spokane
-DESCRIPTION:$89 Pasta Making 101: Nothing Can Stop (Homemade) Noodles Ever dreamed of crafting your own pasta from scratch? Now’s your chance to roll up your sleeves and dive into the art of fresh pasta making! Whether you are a curious beginner or a seasoned home cook\, this skill will elevate your kitchen game…\nhttps://classbento.com/pasta-making-101-with-jake-thompson-spokane?wtn=5cjh8ssf8us&amp\;sess=248682248
-URL:https://classbento.com/pasta-making-101-with-jake-thompson-spokane?wtn=5cjh8ssf8us&amp;sess=248682248
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Get tickets: Pasta Making 101 with Jake Thompson
-TRIGGER:-P21D
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:e82b12dbbcfd@wenatchee-activities
-DTSTAMP:20261225T185513Z
-DTSTART:20270111T000000Z
-DTEND:20270111T020000Z
-SUMMARY:Thai Cooking: Pad Kee Mao with Handmade Rice Noodles
-LOCATION:The Kitchen Engine\, Spokane
-DESCRIPTION:$99 Led by Thai-born Angelina Pitini\, you’ll receive step-by-step guidance in a fun and encouraging environment—no prior Thai cooking experience needed! This interactive session is more than just a cooking class-it’s a full-on culinary adventure. You’ll walk away with new skills\, a deeper appreciation…\nhttps://classbento.com/thai-cooking-pad-kee-mao-with-handmade-rice-noodles-spokane?wtn=5cjh8ssf8us&amp\;sess=248852721
-URL:https://classbento.com/thai-cooking-pad-kee-mao-with-handmade-rice-noodles-spokane?wtn=5cjh8ssf8us&amp;sess=248852721
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Get tickets: Thai Cooking: Pad Kee Mao with Handmade Rice Noodles
-TRIGGER:-P21D
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:6eb8396ec87c@wenatchee-activities
-DTSTAMP:20261225T185513Z
-DTSTART:20270113T014500Z
-DTEND:20270113T040000Z
-SUMMARY:Cake Decorating 101 with Christina Navarro
-LOCATION:The Kitchen Engine\, Spokane
-DESCRIPTION:$99 You’ve asked for it! We’ve searched high and low for the perfect fit\, and are so pleased to introduce Christina Navarro as one of the newest members of our Culinary Instructor Team! Come join us for a fun\, hands on cake decorating class with Baking Me Crazy by Christina! Christina has over 11 years…\nhttps://classbento.com/cake-decorating-101-with-christina-navarro-spokane?wtn=5cjh8ssf8us&amp\;sess=248682249
-URL:https://classbento.com/cake-decorating-101-with-christina-navarro-spokane?wtn=5cjh8ssf8us&amp;sess=248682249
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Get tickets: Cake Decorating 101 with Christina Navarro
-TRIGGER:-P21D
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:b34030e8c0ad@wenatchee-activities
-DTSTAMP:20261225T185513Z
-DTSTART:20270113T030000Z
-DTEND:20270113T050000Z
-SUMMARY:Intro to Improv for Adults at Blue Door Theatre
-LOCATION:Blue Door Theatre\, Spokane
-DESCRIPTION:$209.37 What happens when you step onstage without a script? In this eight-week beginner class\, adults play improv games and create scenes together. Practice listening\, thinking on your feet and building on a scene partner’s ideas. No experience needed. The course meets Tuesdays\, January 12 through March…\nhttps://www.spokaneschoolofimprov.org/adult-classes-1/intro-to-improv-2027
-URL:https://www.spokaneschoolofimprov.org/adult-classes-1/intro-to-improv-2027
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Get tickets: Intro to Improv for Adults at Blue Door Theatre
-TRIGGER:-P21D
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:2629f9c9f589@wenatchee-activities
-DTSTAMP:20261225T185513Z
-DTSTART:20270114T014500Z
-DTEND:20270114T041500Z
-SUMMARY:Mexican Staples with Jamie Aquino
-LOCATION:The Kitchen Engine\, Spokane
-DESCRIPTION:$89 Note: All dishes can be made vegetarian or vegan friendly\, please call or email to let us know your dietary preference once you register for class! On the menu: Pintos Refritos\, Seasoned Black Beans\, Mexican Rice\, and Cheese Enchiladas\nhttps://classbento.com/mexican-staples-with-jamie-aquino-spokane?wtn=5cjh8ssf8us&amp\;sess=248682251
-URL:https://classbento.com/mexican-staples-with-jamie-aquino-spokane?wtn=5cjh8ssf8us&amp;sess=248682251
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Get tickets: Mexican Staples with Jamie Aquino
-TRIGGER:-P21D
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:6e14468c0599@wenatchee-activities
-DTSTAMP:20261225T185513Z
+DTSTAMP:20261226T174930Z
 DTSTART;VALUE=DATE:20270114
 DTEND;VALUE=DATE:20270115
 SUMMARY:Eric Andre Tickets
 LOCATION:Spokane Comedy Club\, Spokane
-DESCRIPTION:Eric Andre brings outrageous absurdity\, unpredictable humor\, and wild comedic energy that keeps audiences on the edge of their seats! 😂🔥 Get ready for bizarre surprises\, chaotic storytelling\, and unexpected punchlines delivered with his one-of-a-kind come\nhttps://allevents.in/spokane/eric-andre-tickets/200031345698514
+DESCRIPTION:https://allevents.in/spokane/eric-andre-tickets/200031345698514
 URL:https://allevents.in/spokane/eric-andre-tickets/200031345698514
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -772,7 +607,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:79d0390dcbd2@wenatchee-activities
-DTSTAMP:20261225T185513Z
+DTSTAMP:20261226T174930Z
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270117
 SUMMARY:Pendleton Whisky Velocity Tour: PBR - Professional Bull Riders
@@ -786,38 +621,8 @@ TRIGGER:-P21D
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:6c484dc471bb@wenatchee-activities
-DTSTAMP:20261225T185513Z
-DTSTART:20270115T200000Z
-DTEND:20270115T213000Z
-SUMMARY:Sourdough Starter Basics with Jeff Halfhide
-LOCATION:The Kitchen Engine\, Spokane
-DESCRIPTION:$69 In this class\, you will take home your own functioning sample of a local mother that has been around for more than a decade that you will touch and feed in class. Creating a good Starter is essential for creating sourdough bread at home! You will go home with: Sourdough Starter Sourdough Starter…\nhttps://classbento.com/sourdough-starter-basics-with-jeff-halfhide-spokane?wtn=5cjh8ssf8us&amp\;sess=248862197
-URL:https://classbento.com/sourdough-starter-basics-with-jeff-halfhide-spokane?wtn=5cjh8ssf8us&amp;sess=248862197
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Get tickets: Sourdough Starter Basics with Jeff Halfhide
-TRIGGER:-P21D
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:82668bc82534@wenatchee-activities
-DTSTAMP:20261225T185513Z
-DTSTART:20270116T040000Z
-DTEND:20270116T063000Z
-SUMMARY:PBR Pendleton Whisky Velocity Tour
-LOCATION:Numerica Veterans Arena\, Spokane
-DESCRIPTION:$28.25 – $340.25 The PBR’s (Professional Bull Riders) Pendleton Whisky Velocity Tour will buck into Numerica Veterans Arena for PBR Spokane on January 15 and January 16\, 2026. For two nights only\, some of the best bull riders in the world will duel with some of the rankest bovine competitors in bull riding in a…\nhttps://numericaarena.com/event.php?eventID=1499
-URL:https://numericaarena.com/event.php?eventID=1499
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Get tickets: PBR Pendleton Whisky Velocity Tour
-TRIGGER:-P21D
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:592ebc67b3f3@wenatchee-activities
-DTSTAMP:20261225T185513Z
+DTSTAMP:20261226T174930Z
 DTSTART;VALUE=DATE:20270116
 DTEND;VALUE=DATE:20270117
 SUMMARY:Lorcana Hyperia City Set Championship
@@ -831,38 +636,8 @@ TRIGGER:-P21D
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:990e3d9e34cf@wenatchee-activities
-DTSTAMP:20261225T185513Z
-DTSTART:20270117T030000Z
-DTEND:20270117T053000Z
-SUMMARY:PBR Pendleton Whisky Velocity Tour
-LOCATION:Numerica Veterans Arena\, Spokane
-DESCRIPTION:$28.25 – $340.25 The PBR’s (Professional Bull Riders) Pendleton Whisky Velocity Tour will buck into Numerica Veterans Arena for PBR Spokane on January 15 and January 16\, 2026. For two nights only\, some of the best bull riders in the world will duel with some of the rankest bovine competitors in bull riding in a…\nhttps://numericaarena.com/event.php?eventID=1499
-URL:https://numericaarena.com/event.php?eventID=1499
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Get tickets: PBR Pendleton Whisky Velocity Tour
-TRIGGER:-P21D
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:40ec72d83ca8@wenatchee-activities
-DTSTAMP:20261225T185513Z
-DTSTART:20270117T033000Z
-DTEND:20270117T053000Z
-SUMMARY:Spokane Symphony: Tchaikovsky Piano Concerto
-LOCATION:Martin Woldson Theater at the Fox\, Spokane
-DESCRIPTION:Pianist Philip Edward Fisher ignites Tchaikovsky’s First Piano Concerto\, famous for its thunderous opening and sweeping melodies. After intermission\, Elgar’s First Symphony unfolds in broad\, noble themes and surging drama\, moving us from shadowed introspection toward a radiant and hard-won triumph.\nhttps://foxtheaterspokane.org/event/tchaikovsky-piano-concerto/
-URL:https://foxtheaterspokane.org/event/tchaikovsky-piano-concerto/
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Get tickets: Spokane Symphony: Tchaikovsky Piano Concerto
-TRIGGER:-P21D
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:32d291561de6@wenatchee-activities
-DTSTAMP:20261225T185513Z
+DTSTAMP:20261226T174930Z
 DTSTART:20270117T040000Z
 DTEND:20270117T060000Z
 SUMMARY:Filter @ Spokane Live\, Spokane Tribe Casino
@@ -877,7 +652,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2be2142c9095@wenatchee-activities
-DTSTAMP:20261225T185513Z
+DTSTAMP:20261226T174930Z
 DTSTART;VALUE=DATE:20270117
 DTEND;VALUE=DATE:20270118
 SUMMARY:Beauty and the Beast - Spokane
@@ -892,7 +667,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:c59b11ad924b@wenatchee-activities
-DTSTAMP:20261225T185513Z
+DTSTAMP:20261226T174930Z
 DTSTART;VALUE=DATE:20270117
 DTEND;VALUE=DATE:20270118
 SUMMARY:The Jury Experience Spokane: Murder on Board Tickets
@@ -906,53 +681,8 @@ TRIGGER:-P21D
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:2c330f4d2e83@wenatchee-activities
-DTSTAMP:20261225T185513Z
-DTSTART:20270117T230000Z
-DTEND:20270119T010000Z
-SUMMARY:Spokane Symphony: Tchaikovsky Piano Concerto
-LOCATION:Martin Woldson Theater at the Fox\, Spokane
-DESCRIPTION:Pianist Philip Edward Fisher ignites Tchaikovsky’s First Piano Concerto\, famous for its thunderous opening and sweeping melodies. After intermission\, Elgar’s First Symphony unfolds in broad\, noble themes and surging drama\, moving us from shadowed introspection toward a radiant and hard-won triumph.\nhttps://foxtheaterspokane.org/event/tchaikovsky-piano-concerto/
-URL:https://foxtheaterspokane.org/event/tchaikovsky-piano-concerto/
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Get tickets: Spokane Symphony: Tchaikovsky Piano Concerto
-TRIGGER:-P21D
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:90b6f0247f34@wenatchee-activities
-DTSTAMP:20261225T185513Z
-DTSTART:20270118T000000Z
-DTEND:20270118T020000Z
-SUMMARY:Thai Cooking: Curry with Angie Pitini
-LOCATION:The Kitchen Engine\, Spokane
-DESCRIPTION:$89.00 Join Thai-born Chef Angelina Pitini for an immersive\, hands-on journey into the art of authentic Thai curry. In this 90% hands-on class\, you’ll learn how to build two iconic Thai curry dishes from the ground up: Massaman and Panang. We’ll begin by making both curry pastes from scratch\, exploring…\nhttps://classbento.com/thai-cooking-curry-with-angie-pitini-spokane
-URL:https://classbento.com/thai-cooking-curry-with-angie-pitini-spokane
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Get tickets: Thai Cooking: Curry with Angie Pitini
-TRIGGER:-P21D
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:76f74aab06e4@wenatchee-activities
-DTSTAMP:20261225T185513Z
-DTSTART:20270121T014500Z
-DTEND:20270121T041500Z
-SUMMARY:Global Soups II with Jamie Aquino
-LOCATION:The Kitchen Engine\, Spokane
-DESCRIPTION:$89 Take your taste buds on a culinary journey around the world in two hours! In Jamie’s second globally influenced soup class\, your palate will journey to Italy and taste creamy\, comforting Cucina Rustica\, then on to the Scottish Highlands for potato and leek soup\, known as Cock-A-Leekie. You’ll…\nhttps://classbento.com/global-soups-ii-with-jamie-aquino-spokane?wtn=5cjh8ssf8us&amp\;sess=248682252
-URL:https://classbento.com/global-soups-ii-with-jamie-aquino-spokane?wtn=5cjh8ssf8us&amp;sess=248682252
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Get tickets: Global Soups II with Jamie Aquino
-TRIGGER:-P21D
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:6061f38747d2@wenatchee-activities
-DTSTAMP:20261225T185513Z
+DTSTAMP:20261226T174930Z
 DTSTART:20270121T050000Z
 DTEND:20270121T070000Z
 SUMMARY:Satsang @ District Bar
@@ -966,23 +696,8 @@ TRIGGER:-P21D
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:7b1964725fd7@wenatchee-activities
-DTSTAMP:20261225T185513Z
-DTSTART:20270122T014500Z
-DTEND:20270122T040000Z
-SUMMARY:Pie School with Kate Lebo
-LOCATION:The Kitchen Engine\, Spokane
-DESCRIPTION:$99 Pie can be sweet or savory\, fancy or rustic\, hot from the oven or straight from the icebox. Whichever way you bake it\, pie is love—and the best pies are made at home by hand. In Kate Lebo’s Pie School\, you’ll learn everything you need know to make pie as easy as it should be. Using recipes from her…\nhttps://classbento.com/pie-school-with-kate-lebo-spokane?wtn=5cjh8ssf8us&amp\;sess=248830301
-URL:https://classbento.com/pie-school-with-kate-lebo-spokane?wtn=5cjh8ssf8us&amp;sess=248830301
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Get tickets: Pie School with Kate Lebo
-TRIGGER:-P21D
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:32daf996f59a@wenatchee-activities
-DTSTAMP:20261225T185513Z
+DTSTAMP:20261226T174930Z
 DTSTART:20270122T043000Z
 DTEND:20270122T063000Z
 SUMMARY:Charles Feelgood @ The Big Dipper
@@ -997,7 +712,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:3de93b4cefd7@wenatchee-activities
-DTSTAMP:20261225T185513Z
+DTSTAMP:20261226T174930Z
 DTSTART:20270122T050000Z
 DTEND:20270122T070000Z
 SUMMARY:Merkules @ District Bar
@@ -1012,7 +727,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:a022efd66f59@wenatchee-activities
-DTSTAMP:20261225T185513Z
+DTSTAMP:20261226T174930Z
 DTSTART;VALUE=DATE:20270122
 DTEND;VALUE=DATE:20270123
 SUMMARY:DJ Pauly D (18 and Over)
@@ -1027,7 +742,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:c3257c31fe15@wenatchee-activities
-DTSTAMP:20261225T185513Z
+DTSTAMP:20261226T174930Z
 DTSTART;VALUE=DATE:20270122
 DTEND;VALUE=DATE:20270123
 SUMMARY:DJ Pauly D at Spokane Live
@@ -1042,7 +757,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:5311442ff8f9@wenatchee-activities
-DTSTAMP:20261225T185513Z
+DTSTAMP:20261226T174930Z
 DTSTART:20270123T040000Z
 DTEND:20270123T060000Z
 SUMMARY:DJ Pauly D @ Spokane Live\, Spokane Tribe Casino
@@ -1057,7 +772,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:66c1891048dd@wenatchee-activities
-DTSTAMP:20261225T185513Z
+DTSTAMP:20261226T174930Z
 DTSTART;VALUE=DATE:20270123
 DTEND;VALUE=DATE:20270124
 SUMMARY:2010's Rave
@@ -1072,7 +787,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fc250aa40da7@wenatchee-activities
-DTSTAMP:20261225T185513Z
+DTSTAMP:20261226T174930Z
 DTSTART;VALUE=DATE:20270123
 DTEND;VALUE=DATE:20270124
 SUMMARY:Folk Night Out: An Indie Folk DJ Night
@@ -1087,7 +802,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:0d5467ab5614@wenatchee-activities
-DTSTAMP:20261225T185513Z
+DTSTAMP:20261226T174930Z
 DTSTART;VALUE=DATE:20270123
 DTEND;VALUE=DATE:20270124
 SUMMARY:Kansas at Spokane Live
@@ -1102,7 +817,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:78f4f74e1079@wenatchee-activities
-DTSTAMP:20261225T185513Z
+DTSTAMP:20261226T174930Z
 DTSTART;VALUE=DATE:20270123
 DTEND;VALUE=DATE:20270124
 SUMMARY:Spokane Chiefs vs. Prince George Cougars
@@ -1117,7 +832,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:8f0e7f0b9003@wenatchee-activities
-DTSTAMP:20261225T185513Z
+DTSTAMP:20261226T174930Z
 DTSTART:20270124T030000Z
 DTEND:20270124T050000Z
 SUMMARY:Kansas @ Spokane Live\, Spokane Tribe Casino
@@ -1132,7 +847,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:9f2f1330dd4d@wenatchee-activities
-DTSTAMP:20261225T185513Z
+DTSTAMP:20261226T174930Z
 DTSTART;VALUE=DATE:20270124
 DTEND;VALUE=DATE:20270125
 SUMMARY:Fairy Tales and Fables at Martin Woldson Theater at the Fox
@@ -1147,7 +862,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:e65187961f7c@wenatchee-activities
-DTSTAMP:20261225T185513Z
+DTSTAMP:20261226T174930Z
 DTSTART;VALUE=DATE:20270124
 DTEND;VALUE=DATE:20270125
 SUMMARY:Nspire Wedding Show 2027
@@ -1161,23 +876,8 @@ TRIGGER:-P21D
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:385078879969@wenatchee-activities
-DTSTAMP:20261225T185513Z
-DTSTART:20270124T190000Z
-DTEND:20270124T210000Z
-SUMMARY:Pasta Making 101 with Jake Thompson
-LOCATION:The Kitchen Engine\, Spokane
-DESCRIPTION:$89 Ever dreamed of crafting your own pasta from scratch? Now’s your chance to roll up your sleeves and dive into the art of fresh pasta making! Whether you are a curious beginner or a seasoned home cook\, this skill will elevate your kitchen game year-round. Meet Your Instructor: Jake is a self-taught…\nhttps://classbento.com/pasta-making-101-with-jake-thompson-spokane?wtn=5cjh8ssf8us&amp\;sess=248682253
-URL:https://classbento.com/pasta-making-101-with-jake-thompson-spokane?wtn=5cjh8ssf8us&amp;sess=248682253
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Get tickets: Pasta Making 101 with Jake Thompson
-TRIGGER:-P21D
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:d97d030fa2ca@wenatchee-activities
-DTSTAMP:20261225T185513Z
+DTSTAMP:20261226T174930Z
 DTSTART:20270125T024500Z
 DTEND:20270125T044500Z
 SUMMARY:Atmosphere @ Knitting Factory - Spokane
@@ -1191,23 +891,8 @@ TRIGGER:-P21D
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:c2c0a34475f3@wenatchee-activities
-DTSTAMP:20261225T185513Z
-DTSTART;VALUE=DATE:20270127
-DTEND;VALUE=DATE:20270128
-SUMMARY:John Craigie Tickets
-LOCATION:Knitting Factory Spokane - Spokane\, WA\, Spokane
-DESCRIPTION:https://allevents.in/spokane/john-craigie-tickets/200031071817039
-URL:https://allevents.in/spokane/john-craigie-tickets/200031071817039
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Get tickets: John Craigie Tickets
-TRIGGER:-P21D
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:62a8d9bf667b@wenatchee-activities
-DTSTAMP:20261225T185513Z
+DTSTAMP:20261226T174930Z
 DTSTART:20270128T033000Z
 DTEND:20270128T053000Z
 SUMMARY:Escape from the ZOO @ The Big Dipper
@@ -1222,7 +907,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:e1dfecee8eb8@wenatchee-activities
-DTSTAMP:20261225T185513Z
+DTSTAMP:20261226T174930Z
 DTSTART:20270128T040000Z
 DTEND:20270128T060000Z
 SUMMARY:John Craigie @ Knitting Factory - Spokane
@@ -1237,7 +922,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:b5c6ada1a82a@wenatchee-activities
-DTSTAMP:20261225T185513Z
+DTSTAMP:20261226T174930Z
 DTSTART;VALUE=DATE:20270128
 DTEND;VALUE=DATE:20270129
 SUMMARY:Dolly Fest 2027
@@ -1252,7 +937,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fcd34a8b3dc0@wenatchee-activities
-DTSTAMP:20261225T185513Z
+DTSTAMP:20261226T174930Z
 DTSTART:20270129T023000Z
 DTEND:20270129T043000Z
 SUMMARY:Girl of Glass @ The Big Dipper
@@ -1267,7 +952,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:33c4e1bcc36f@wenatchee-activities
-DTSTAMP:20261225T185513Z
+DTSTAMP:20261226T174930Z
 DTSTART:20270129T040000Z
 DTEND:20270129T060000Z
 SUMMARY:Twin Fin @ District Bar
@@ -1282,7 +967,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:07ee1d35a82a@wenatchee-activities
-DTSTAMP:20261225T185513Z
+DTSTAMP:20261226T174930Z
 DTSTART:20270130T043000Z
 DTEND:20270130T063000Z
 SUMMARY:Broadway Rave @ District Bar
@@ -1297,7 +982,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:917e0362955c@wenatchee-activities
-DTSTAMP:20261225T185513Z
+DTSTAMP:20261226T174930Z
 DTSTART;VALUE=DATE:20270130
 DTEND;VALUE=DATE:20270131
 SUMMARY:Fly Fishing Film Tour 2027 - Spokane\, WA
@@ -1312,7 +997,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:706d93c1f855@wenatchee-activities
-DTSTAMP:20261225T185513Z
+DTSTAMP:20261226T174930Z
 DTSTART;VALUE=DATE:20270130
 DTEND;VALUE=DATE:20270131
 SUMMARY:Post Falls Lions Second Annual Winterfest
@@ -1327,7 +1012,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:6f033ff462bf@wenatchee-activities
-DTSTAMP:20261225T185513Z
+DTSTAMP:20261226T174930Z
 DTSTART:20270131T040000Z
 DTEND:20270131T060000Z
 SUMMARY:The FrontMen @ Spokane Live\, Spokane Tribe Casino
@@ -1342,7 +1027,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:6245d3f30ad5@wenatchee-activities
-DTSTAMP:20261225T185513Z
+DTSTAMP:20261226T174930Z
 DTSTART:20270201T040000Z
 DTEND:20270201T060000Z
 SUMMARY:Effin @ Knitting Factory - Spokane
@@ -1356,38 +1041,23 @@ TRIGGER:-P21D
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:8cf2d87ccbee@wenatchee-activities
-DTSTAMP:20261225T185513Z
-DTSTART:20270203T014500Z
-DTEND:20270203T034500Z
-SUMMARY:Thai Cooking: Curry with Angie Pitini
-LOCATION:The Kitchen Engine\, Spokane
-DESCRIPTION:$89.00 Join Thai-born Chef Angelina Pitini for an immersive\, hands-on journey into the art of authentic Thai curry. In this 90% hands-on class\, you’ll learn how to build two iconic Thai curry dishes from the ground up: Massaman and Panang. We’ll begin by making both curry pastes from scratch\, exploring…\nhttps://classbento.com/thai-cooking-curry-with-angie-pitini-spokane
-URL:https://classbento.com/thai-cooking-curry-with-angie-pitini-spokane
+UID:392dd8fccc3d@wenatchee-activities
+DTSTAMP:20261226T174930Z
+DTSTART;VALUE=DATE:20270202
+DTEND;VALUE=DATE:20270204
+SUMMARY:Mrs. Doubtfire - The Musical
+LOCATION:First Interstate Center for the Arts\, Spokane
+DESCRIPTION:https://allevents.in/spokane/mrs-doubtfire-the-musical/2300031217502847
+URL:https://allevents.in/spokane/mrs-doubtfire-the-musical/2300031217502847
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Get tickets: Thai Cooking: Curry with Angie Pitini
-TRIGGER:-P21D
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:bf675c98cc9c@wenatchee-activities
-DTSTAMP:20261225T185513Z
-DTSTART:20270203T030000Z
-DTEND:20270203T050000Z
-SUMMARY:Mrs. Doubtfire
-LOCATION:First Interstate Center for Arts\, Spokane
-DESCRIPTION:Not listed Everyone’s favorite Scottish nanny is headed to Spokane in this internationally acclaimed hit musical critics call “wonderful\, heart-warming\, and laugh-out-loud funny” (Manchester Evening News) and “a feel-good\, family-friendly comedy that delivers” (The Hollywood Reporter). Based on the beloved…\nhttps://www.broadwayspokane.com/events/detail/doubtfire
-URL:https://www.broadwayspokane.com/events/detail/doubtfire
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Get tickets: Mrs. Doubtfire
+DESCRIPTION:Get tickets: Mrs. Doubtfire - The Musical
 TRIGGER:-P21D
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:71c1f9df0e93@wenatchee-activities
-DTSTAMP:20261225T185513Z
+DTSTAMP:20261226T174930Z
 DTSTART:20270203T033000Z
 DTEND:20270203T053000Z
 SUMMARY:Saidan @ The Big Dipper
@@ -1401,23 +1071,8 @@ TRIGGER:-P21D
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:ec6ae4e7b376@wenatchee-activities
-DTSTAMP:20261225T185513Z
-DTSTART:20270204T030000Z
-DTEND:20270204T050000Z
-SUMMARY:Mrs. Doubtfire
-LOCATION:First Interstate Center for Arts\, Spokane
-DESCRIPTION:Not listed Everyone’s favorite Scottish nanny is headed to Spokane in this internationally acclaimed hit musical critics call “wonderful\, heart-warming\, and laugh-out-loud funny” (Manchester Evening News) and “a feel-good\, family-friendly comedy that delivers” (The Hollywood Reporter). Based on the beloved…\nhttps://www.broadwayspokane.com/events/detail/doubtfire
-URL:https://www.broadwayspokane.com/events/detail/doubtfire
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Get tickets: Mrs. Doubtfire
-TRIGGER:-P21D
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:80bd04d3e85d@wenatchee-activities
-DTSTAMP:20261225T185513Z
+DTSTAMP:20261226T174930Z
 DTSTART:20270204T040000Z
 DTEND:20270204T060000Z
 SUMMARY:Whitey Morgan and the 78's @ Knitting Factory - Spokane
@@ -1431,38 +1086,8 @@ TRIGGER:-P21D
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:6d818f4bf419@wenatchee-activities
-DTSTAMP:20261225T185513Z
-DTSTART:20270205T030000Z
-DTEND:20270205T053000Z
-SUMMARY:Taylor Tomlinson
-LOCATION:First Interstate Center for Arts\, Spokane
-DESCRIPTION:$47.50 – $131.25 Celebrated comedian Taylor Tomlinson is hitting the road once again\, announcing the first leg of her highly anticipated new stand-up tour\, Nobody Asked You To Do That\, which includes a stop at First Interstate Center for the Arts on February 4\, 2027!\nhttps://firstinterstatecenter.org/event/taylor-tomlinson-2/
-URL:https://firstinterstatecenter.org/event/taylor-tomlinson-2/
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Get tickets: Taylor Tomlinson
-TRIGGER:-P21D
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:873f5ff72702@wenatchee-activities
-DTSTAMP:20261225T185513Z
-DTSTART:20270205T030000Z
-DTEND:20270205T060000Z
-SUMMARY:Third Day
-LOCATION:Numerica Veterans Arena\, Spokane
-DESCRIPTION:$25.68 – $259.36 Experience THIRD DAY\, the iconic band that helped shape Christian music\, as they embark on the final leg of their 30th Anniversary Tour. Original members Mac Powell\, Mark Lee\, David Carr\, and Tai Anderson reunite for a limited run of U.S. shows celebrating three decades of hits from their legendary…\nhttps://numericaarena.com/event.php?eventID=1628
-URL:https://numericaarena.com/event.php?eventID=1628
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Get tickets: Third Day
-TRIGGER:-P21D
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:481e07ab9be9@wenatchee-activities
-DTSTAMP:20261225T185513Z
+DTSTAMP:20261226T174930Z
 DTSTART;VALUE=DATE:20270205
 DTEND;VALUE=DATE:20270206
 SUMMARY:The Piano Guys Tickets
@@ -1476,23 +1101,8 @@ TRIGGER:-P21D
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:afd2bc59088c@wenatchee-activities
-DTSTAMP:20261225T185513Z
-DTSTART:20270205T160000Z
-DTEND:20270206T010000Z
-SUMMARY:The Piano Guys
-LOCATION:First Interstate Center for Arts\, Spokane
-DESCRIPTION:$64.64 Musical phenomenon The Piano Guys are bringing their signature blend of classical music\, pop and cinematic arrangements to First Interstate Center for the Arts on Friday\, February 5\, 2027. With more than 2 billion global streams and six No. 1 debuts on Billboard’s Top Classical Albums chart\, the…\nhttps://firstinterstatecenter.org/event/the-piano-guys/
-URL:https://firstinterstatecenter.org/event/the-piano-guys/
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Get tickets: The Piano Guys
-TRIGGER:-P21D
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:b0c684107cf4@wenatchee-activities
-DTSTAMP:20261225T185513Z
+DTSTAMP:20261226T174930Z
 DTSTART:20270206T030000Z
 DTEND:20270206T050000Z
 SUMMARY:Fox and Bones @ The Chameleon
@@ -1506,8 +1116,23 @@ TRIGGER:-P21D
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:afd2bc59088c@wenatchee-activities
+DTSTAMP:20261226T174930Z
+DTSTART:20270206T030000Z
+DTEND:20270206T050000Z
+SUMMARY:The Piano Guys @ First Interstate Center for the Arts
+LOCATION:First Interstate Center for the Arts\, Spokane
+DESCRIPTION:The Piano Guys at First Interstate Center for the Arts at 2027-02-05T19:00:00-0800\nhttp://www.songkick.com/concerts/43444882-piano-guys-at-first-interstate-center-for-the-arts?utm_medium=organic&utm_source=microformat
+URL:http://www.songkick.com/concerts/43444882-piano-guys-at-first-interstate-center-for-the-arts?utm_medium=organic&utm_source=microformat
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Get tickets: The Piano Guys @ First Interstate Center for the Arts
+TRIGGER:-P21D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:db5e01dee49c@wenatchee-activities
-DTSTAMP:20261225T185513Z
+DTSTAMP:20261226T174930Z
 DTSTART;VALUE=DATE:20270206
 DTEND;VALUE=DATE:20270207
 SUMMARY:Alien Ant Farm at Spokane Live
@@ -1522,7 +1147,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:c544f2675968@wenatchee-activities
-DTSTAMP:20261225T185513Z
+DTSTAMP:20261226T174930Z
 DTSTART;VALUE=DATE:20270206
 DTEND;VALUE=DATE:20270207
 SUMMARY:Leadership Lights the Way - Destination Paradise
@@ -1536,38 +1161,8 @@ TRIGGER:-P21D
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:c5a57ba0070e@wenatchee-activities
-DTSTAMP:20261225T185513Z
-DTSTART;VALUE=DATE:20270206
-DTEND;VALUE=DATE:20270213
-SUMMARY:Spokane Chiefs vs. Wenatchee Wild
-LOCATION:Numerica Veterans Arena\, Spokane
-DESCRIPTION:https://allevents.in/spokane/spokane-chiefs-vs-wenatchee-wild/210003127618280
-URL:https://allevents.in/spokane/spokane-chiefs-vs-wenatchee-wild/210003127618280
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Get tickets: Spokane Chiefs vs. Wenatchee Wild
-TRIGGER:-P21D
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:8badfcd2672a@wenatchee-activities
-DTSTAMP:20261225T185513Z
-DTSTART:20270207T033000Z
-DTEND:20270207T053000Z
-SUMMARY:Spokane Symphony: The Sea
-LOCATION:Martin Woldson Theater at the Fox\, Spokane
-DESCRIPTION:Bax’s Tintagel rises from the Cornish cliffs in surging waves of myth and legend. Principal Percussionist Leigh Wilson commands the stage in Jennifer Higdon’s electrifying Percussion Concerto. Debussy’s La Mer completes the voyage in shimmering orchestral color\, a masterpiece that captures…\nhttps://foxtheaterspokane.org/event/the-sea/
-URL:https://foxtheaterspokane.org/event/the-sea/
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Get tickets: Spokane Symphony: The Sea
-TRIGGER:-P21D
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:0737f117bef4@wenatchee-activities
-DTSTAMP:20261225T185513Z
+DTSTAMP:20261226T174930Z
 DTSTART:20270207T040000Z
 DTEND:20270207T060000Z
 SUMMARY:Alien Ant Farm @ Spokane Live\, Spokane Tribe Casino
@@ -1582,7 +1177,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:ff82a2f83fdd@wenatchee-activities
-DTSTAMP:20261225T185513Z
+DTSTAMP:20261226T174930Z
 DTSTART:20270207T040000Z
 DTEND:20270207T060000Z
 SUMMARY:Brandy Clark @ Bing Crosby Theater
@@ -1597,7 +1192,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fb3e851c0d9d@wenatchee-activities
-DTSTAMP:20261225T185513Z
+DTSTAMP:20261226T174930Z
 DTSTART;VALUE=DATE:20270207
 DTEND;VALUE=DATE:20270208
 SUMMARY:Mojo Brookzz (Under 16 must be accompanied by adult)
@@ -1612,7 +1207,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:6c87dbfac6c6@wenatchee-activities
-DTSTAMP:20261225T185513Z
+DTSTAMP:20261226T174930Z
 DTSTART;VALUE=DATE:20270207
 DTEND;VALUE=DATE:20270208
 SUMMARY:Parmalee at Spokane Tribe
@@ -1626,23 +1221,8 @@ TRIGGER:-P21D
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:8ac7eb7cbc76@wenatchee-activities
-DTSTAMP:20261225T185513Z
-DTSTART:20270207T230000Z
-DTEND:20270209T010000Z
-SUMMARY:Spokane Symphony: The Sea
-LOCATION:Martin Woldson Theater at the Fox\, Spokane
-DESCRIPTION:Bax’s Tintagel rises from the Cornish cliffs in surging waves of myth and legend. Principal Percussionist Leigh Wilson commands the stage in Jennifer Higdon’s electrifying Percussion Concerto. Debussy’s La Mer completes the voyage in shimmering orchestral color\, a masterpiece that captures…\nhttps://foxtheaterspokane.org/event/the-sea/
-URL:https://foxtheaterspokane.org/event/the-sea/
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Get tickets: Spokane Symphony: The Sea
-TRIGGER:-P21D
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:1d537abc65e4@wenatchee-activities
-DTSTAMP:20261225T185513Z
+DTSTAMP:20261226T174930Z
 DTSTART:20270208T040000Z
 DTEND:20270208T060000Z
 SUMMARY:Parmalee @ Spokane Live\, Spokane Tribe Casino
@@ -1657,7 +1237,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:a0ce100d6ad2@wenatchee-activities
-DTSTAMP:20261225T185513Z
+DTSTAMP:20261226T174930Z
 DTSTART:20270208T050000Z
 DTEND:20270208T070000Z
 SUMMARY:Brainstory @ District Bar
@@ -1672,7 +1252,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:e2d75acb3b76@wenatchee-activities
-DTSTAMP:20261225T185513Z
+DTSTAMP:20261226T174930Z
 DTSTART:20270212T050000Z
 DTEND:20270212T070000Z
 SUMMARY:Super Future @ District Bar
@@ -1687,7 +1267,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:13a90a70c676@wenatchee-activities
-DTSTAMP:20261225T185513Z
+DTSTAMP:20261226T174930Z
 DTSTART;VALUE=DATE:20270212
 DTEND;VALUE=DATE:20270213
 SUMMARY:Candlelight: Tribute to Sade
@@ -1702,7 +1282,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:23e628f0dfc8@wenatchee-activities
-DTSTAMP:20261225T185513Z
+DTSTAMP:20261226T174930Z
 DTSTART:20270213T050000Z
 DTEND:20270213T070000Z
 SUMMARY:Where's West? @ District Bar
@@ -1716,38 +1296,8 @@ TRIGGER:-P21D
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:3e8b8ae56cd6@wenatchee-activities
-DTSTAMP:20261225T185513Z
-DTSTART:20270214T000000Z
-DTEND:20270214T075900Z
-SUMMARY:Spokane Valentine’s Bar Crawl 2027
-LOCATION:Fast Eddies\, Spokane
-DESCRIPTION:$18.41 Grab your favorite people and sip\, dance\, and celebrate all kinds of love Spokane Valentine’s Day Bar Crawl on February 13th! 💘 Love On Tap This Valentine’s! 💘 Dress your vibe (Red: taken\, Pink: complicated\, or White: single & ready to mingle) and sip your way through a night of flirty fun! 🚦 Click…\nhttps://eventvesta.com/events/176970/t/tickets
-URL:https://eventvesta.com/events/176970/t/tickets
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Get tickets: Spokane Valentine’s Bar Crawl 2027
-TRIGGER:-P21D
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:2b9ca6feebe2@wenatchee-activities
-DTSTAMP:20261225T185513Z
-DTSTART:20270214T033000Z
-DTEND:20270214T053000Z
-SUMMARY:Spokane Symphony: The Princess Bride
-LOCATION:Martin Woldson Theater at the Fox\, Spokane
-DESCRIPTION:Fencing\, fighting\, revenge\, giants\, monsters\, chases\, escapes\, true love\, miracles… Experience one of the most beloved films of all time as never before… with the power of the Spokane Symphony performing the entire musical score live-to-picture! Missing this cinematic concert experience would be…\nhttps://foxtheaterspokane.org/event/the-princess-bride/
-URL:https://foxtheaterspokane.org/event/the-princess-bride/
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Get tickets: Spokane Symphony: The Princess Bride
-TRIGGER:-P21D
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:9ae6dbebf485@wenatchee-activities
-DTSTAMP:20261225T185513Z
+DTSTAMP:20261226T174930Z
 DTSTART:20270214T040000Z
 DTEND:20270214T060000Z
 SUMMARY:Tim Montana @ District Bar
@@ -1762,7 +1312,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:639e62a91312@wenatchee-activities
-DTSTAMP:20261225T185513Z
+DTSTAMP:20261226T174930Z
 DTSTART:20270217T033000Z
 DTEND:20270217T053000Z
 SUMMARY:Jeffrey Nothing @ The Big Dipper
@@ -1777,7 +1327,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fcdac1e262e9@wenatchee-activities
-DTSTAMP:20261225T185513Z
+DTSTAMP:20261226T174930Z
 DTSTART:20270218T040000Z
 DTEND:20270218T060000Z
 SUMMARY:Trampled by Turtles @ Knitting Factory - Spokane
@@ -1792,7 +1342,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:d2fe954acc2e@wenatchee-activities
-DTSTAMP:20261225T185513Z
+DTSTAMP:20261226T174930Z
 DTSTART;VALUE=DATE:20270218
 DTEND;VALUE=DATE:20270219
 SUMMARY:Voces8 @ Myrtle Woldson Performing Arts Center
@@ -1807,7 +1357,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:f0d3dd1e5de5@wenatchee-activities
-DTSTAMP:20261225T185513Z
+DTSTAMP:20261226T174930Z
 DTSTART:20270219T033000Z
 DTEND:20270219T053000Z
 SUMMARY:Chris Cagle @ Northern Quest Casino
@@ -1822,7 +1372,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:ec254e30c5ec@wenatchee-activities
-DTSTAMP:20261225T185513Z
+DTSTAMP:20261226T174930Z
 DTSTART:20270219T033000Z
 DTEND:20270219T053000Z
 SUMMARY:Julian Gray @ The Big Dipper
@@ -1837,7 +1387,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:8ab6cce95eec@wenatchee-activities
-DTSTAMP:20261225T185513Z
+DTSTAMP:20261226T174930Z
 DTSTART:20270219T033000Z
 DTEND:20270219T053000Z
 SUMMARY:Phoebe Bridgers @ Numerica Veterans Arena
@@ -1851,23 +1401,8 @@ TRIGGER:-P21D
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:fdad966f0643@wenatchee-activities
-DTSTAMP:20261225T185513Z
-DTSTART:20270219T033000Z
-DTEND:20270219T070000Z
-SUMMARY:Phoebe Bridgers: The Lost Tour
-LOCATION:Numerica Veterans Arena\, Spokane
-DESCRIPTION:$71.75 – $197.50 Phoebe Bridgers is bringing The Lost Tour to Spokane at Numerica Veterans Arena on Thursday\, February 18 with very special guest Grouper. Phoebe Bridgers is donating $1 per ticket to the National Immigration Project\, which defends the rights of all people in the United States\, regardless of…\nhttps://numericaarena.com/event.php?eventID=1637
-URL:https://numericaarena.com/event.php?eventID=1637
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Get tickets: Phoebe Bridgers: The Lost Tour
-TRIGGER:-P21D
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:540fbc58070e@wenatchee-activities
-DTSTAMP:20261225T185513Z
+DTSTAMP:20261226T174930Z
 DTSTART;VALUE=DATE:20270219
 DTEND;VALUE=DATE:20270220
 SUMMARY:Artifakts @ The Red Room
@@ -1882,7 +1417,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:7a1638ac292d@wenatchee-activities
-DTSTAMP:20261225T185513Z
+DTSTAMP:20261226T174930Z
 DTSTART;VALUE=DATE:20270219
 DTEND;VALUE=DATE:20270221
 SUMMARY:Spokane Comedy Film Festival 2027
@@ -1897,7 +1432,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:93dcee7b144c@wenatchee-activities
-DTSTAMP:20261225T185513Z
+DTSTAMP:20261226T174930Z
 DTSTART;VALUE=DATE:20270219
 DTEND;VALUE=DATE:20270220
 SUMMARY:Uriah Heep: Magician's Farewell Tour
@@ -1911,23 +1446,8 @@ TRIGGER:-P21D
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:976a318228f6@wenatchee-activities
-DTSTAMP:20261225T185513Z
-DTSTART:20270220T020000Z
-DTEND:20270220T050000Z
-SUMMARY:Inland NW Honor Flight Gala and Casino Night
-LOCATION:Centennial Hotel\, Spokane
-DESCRIPTION:$150.00 Join us for a night of excitement and celebration at the 5th Annual Inland NW Honor Flight Gala and Casino Night! It will be an evening filled with casino and amusement games\, live music by the Kevin Shay Band\, and stories from veterans who have been transformed from their Honor Flight journey. All…\nhttps://www.inwhonorflight.org/
-URL:https://www.inwhonorflight.org/
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Get tickets: Inland NW Honor Flight Gala and Casino Night
-TRIGGER:-P21D
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:203630a32350@wenatchee-activities
-DTSTAMP:20261225T185513Z
+DTSTAMP:20261226T174930Z
 DTSTART:20270220T040000Z
 DTEND:20270220T060000Z
 SUMMARY:Uriah Heep @ Knitting Factory - Spokane
@@ -1942,7 +1462,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:a132d1ff9e42@wenatchee-activities
-DTSTAMP:20261225T185513Z
+DTSTAMP:20261226T174930Z
 DTSTART:20270221T020000Z
 DTEND:20270221T040000Z
 SUMMARY:Everyone Loves A Villain @ The Chameleon
@@ -1957,7 +1477,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:6a22e0c4cc90@wenatchee-activities
-DTSTAMP:20261225T185513Z
+DTSTAMP:20261226T174930Z
 DTSTART:20270221T040000Z
 DTEND:20270221T060000Z
 SUMMARY:Zoso – the Ultimate Led Zeppelin Experience @ Knitting Factory - Spokane
@@ -1972,7 +1492,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:7fd8a6c87519@wenatchee-activities
-DTSTAMP:20261225T185513Z
+DTSTAMP:20261226T174930Z
 DTSTART;VALUE=DATE:20270221
 DTEND;VALUE=DATE:20270222
 SUMMARY:Crunk Witch presents: HXNCLB @ The Big Dipper
@@ -1987,7 +1507,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:6a149db1f994@wenatchee-activities
-DTSTAMP:20261225T185513Z
+DTSTAMP:20261226T174930Z
 DTSTART;VALUE=DATE:20270224
 DTEND;VALUE=DATE:20270228
 SUMMARY:Home & Yard Show
@@ -2002,7 +1522,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:156a6d3f7af4@wenatchee-activities
-DTSTAMP:20261225T185513Z
+DTSTAMP:20261226T174930Z
 DTSTART:20270225T040000Z
 DTEND:20270225T060000Z
 SUMMARY:Blue October @ Knitting Factory - Spokane
@@ -2017,7 +1537,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:1f45123005a6@wenatchee-activities
-DTSTAMP:20261225T185513Z
+DTSTAMP:20261226T174930Z
 DTSTART:20270226T030000Z
 DTEND:20270226T050000Z
 SUMMARY:Elevation Worship @ Numerica Veterans Arena
@@ -2032,7 +1552,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:ed85061a7387@wenatchee-activities
-DTSTAMP:20261225T185513Z
+DTSTAMP:20261226T174930Z
 DTSTART:20270226T050000Z
 DTEND:20270226T070000Z
 SUMMARY:Damien Jurado @ District Bar
@@ -2047,7 +1567,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:3fab475e6bd7@wenatchee-activities
-DTSTAMP:20261225T185513Z
+DTSTAMP:20261226T174930Z
 DTSTART:20270227T040000Z
 DTEND:20270227T060000Z
 SUMMARY:Madball @ District Bar
@@ -2062,7 +1582,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:e64b7dd7ba95@wenatchee-activities
-DTSTAMP:20261225T185513Z
+DTSTAMP:20261226T174930Z
 DTSTART:20270227T040000Z
 DTEND:20270227T060000Z
 SUMMARY:Quiet Riot @ Spokane Live\, Spokane Tribe Casino
@@ -2077,7 +1597,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:eaf8eaeed50d@wenatchee-activities
-DTSTAMP:20261225T185513Z
+DTSTAMP:20261226T174930Z
 DTSTART:20270227T040000Z
 DTEND:20270227T060000Z
 SUMMARY:SOB x RBE @ Knitting Factory - Spokane
@@ -2092,7 +1612,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:426829027921@wenatchee-activities
-DTSTAMP:20261225T185513Z
+DTSTAMP:20261226T174930Z
 DTSTART;VALUE=DATE:20270227
 DTEND;VALUE=DATE:20270228
 SUMMARY:Adam Ray
@@ -2107,7 +1627,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:eff8110eaf78@wenatchee-activities
-DTSTAMP:20261225T185513Z
+DTSTAMP:20261226T174930Z
 DTSTART;VALUE=DATE:20270227
 DTEND;VALUE=DATE:20270328
 SUMMARY:Spokane Chiefs vs. Tri-City Americans
@@ -2121,8 +1641,23 @@ TRIGGER:-P21D
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:d1309861df3f@wenatchee-activities
+DTSTAMP:20261226T174930Z
+DTSTART;VALUE=DATE:20270227
+DTEND;VALUE=DATE:20270228
+SUMMARY:Tinsley Ellis Labor of Love Tour w/ Special guest Justyn Priest
+LOCATION:Players & Spectators - Bar & Grill\, Spokane Valley
+DESCRIPTION:$35.00 \nhttps://allevents.in/spokane-valley/tinsley-ellis-labor-of-love-tour-w-special-guest-justyn-priest/100002007697549416
+URL:https://allevents.in/spokane-valley/tinsley-ellis-labor-of-love-tour-w-special-guest-justyn-priest/100002007697549416
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Get tickets: Tinsley Ellis Labor of Love Tour w/ Special guest Justyn Priest
+TRIGGER:-P21D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:7d57d3a86831@wenatchee-activities
-DTSTAMP:20261225T185513Z
+DTSTAMP:20261226T174930Z
 DTSTART:20270228T030000Z
 DTEND:20270228T050000Z
 SUMMARY:Tinsley Ellis @ Players & Spectators
@@ -2137,7 +1672,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:f7efd63afce3@wenatchee-activities
-DTSTAMP:20261225T185513Z
+DTSTAMP:20261226T174930Z
 DTSTART:20270228T031500Z
 DTEND:20270228T051500Z
 SUMMARY:Life of Agony @ District Bar
@@ -2152,7 +1687,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fe5a9133a0b5@wenatchee-activities
-DTSTAMP:20261225T185513Z
+DTSTAMP:20261226T174930Z
 DTSTART:20270301T030000Z
 DTEND:20270301T050000Z
 SUMMARY:Pat Barrett @ Turning Point Open Bible Church
@@ -2166,23 +1701,8 @@ TRIGGER:-P21D
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:9710b4e6c81c@wenatchee-activities
-DTSTAMP:20261225T185513Z
-DTSTART;VALUE=DATE:20270303
-DTEND;VALUE=DATE:20270304
-SUMMARY:Blue October - Boise
-LOCATION:Knitting Factory [Spokane]\, Spokane
-DESCRIPTION:https://allevents.in/spokane/blue-october-boise/200031129539449
-URL:https://allevents.in/spokane/blue-october-boise/200031129539449
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Get tickets: Blue October - Boise
-TRIGGER:-P21D
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:ccc17b290ab4@wenatchee-activities
-DTSTAMP:20261225T185513Z
+DTSTAMP:20261226T174930Z
 DTSTART:20270304T040000Z
 DTEND:20270304T060000Z
 SUMMARY:CHVRCHES - LIVE 2027 @ Knitting Factory - Spokane
@@ -2197,7 +1717,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:cb6b8b282ed5@wenatchee-activities
-DTSTAMP:20261225T185513Z
+DTSTAMP:20261226T174930Z
 DTSTART:20270305T040000Z
 DTEND:20270305T060000Z
 SUMMARY:Zingara @ Knitting Factory - Spokane
@@ -2212,22 +1732,22 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:de6a35e90b78@wenatchee-activities
-DTSTAMP:20261225T185513Z
+DTSTAMP:20261226T174930Z
 DTSTART:20270306T033000Z
-DTEND:20270306T070000Z
-SUMMARY:Dylan Scott
-LOCATION:First Interstate Center for Arts\, Spokane
-DESCRIPTION:$51.33 – $308.21 Country music superstar Dylan Scott is bringing the Dear Big City Tour to First Interstate Center on Friday\, March 5. Special guests include Graham Barham and Jacob Hackworth.\nhttps://firstinterstatecenter.org/event/dylan-scott/
-URL:https://firstinterstatecenter.org/event/dylan-scott/
+DTEND:20270306T053000Z
+SUMMARY:Dylan Scott @ First Interstate Center for the Arts
+LOCATION:First Interstate Center for the Arts\, Spokane
+DESCRIPTION:Dylan Scott and Graham Barham at First Interstate Center for the Arts at 2027-03-05T19:30:00-0800\nhttp://www.songkick.com/concerts/43422665-dylan-scott-at-first-interstate-center-for-the-arts?utm_medium=organic&utm_source=microformat
+URL:http://www.songkick.com/concerts/43422665-dylan-scott-at-first-interstate-center-for-the-arts?utm_medium=organic&utm_source=microformat
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Get tickets: Dylan Scott
+DESCRIPTION:Get tickets: Dylan Scott @ First Interstate Center for the Arts
 TRIGGER:-P21D
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:607a1ae7bafc@wenatchee-activities
-DTSTAMP:20261225T185513Z
+DTSTAMP:20261226T174930Z
 DTSTART;VALUE=DATE:20270306
 DTEND;VALUE=DATE:20270307
 SUMMARY:Bassurgence @ The Red Room
@@ -2242,7 +1762,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:69e2bd13d7e9@wenatchee-activities
-DTSTAMP:20261225T185513Z
+DTSTAMP:20261226T174930Z
 DTSTART:20270307T030000Z
 DTEND:20270307T050000Z
 SUMMARY:Lilly Hiatt @ District Bar
@@ -2256,23 +1776,8 @@ TRIGGER:-P21D
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:7f7acca563de@wenatchee-activities
-DTSTAMP:20261225T185513Z
-DTSTART:20270307T030000Z
-DTEND:20270307T050000Z
-SUMMARY:Mystic Pizza
-LOCATION:First Interstate Center for Arts\, Spokane
-DESCRIPTION:Not listed Mystic Pizza is a new musical based on the 1988 rom-com from MGM and screenwriter Amy Holden Jones . Adapted by Sandy Rustin \, with arrangements and orchestrations by Carmel Dean \, choreographed by Connor Gallagher \, and directed by Casey Hushion \, Mystic Pizza tells the story of three…\nhttps://www.broadwayspokane.com/events/detail/mystic-pizza
-URL:https://www.broadwayspokane.com/events/detail/mystic-pizza
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Get tickets: Mystic Pizza
-TRIGGER:-P21D
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:e9a87474fae5@wenatchee-activities
-DTSTAMP:20261225T185513Z
+DTSTAMP:20261226T174930Z
 DTSTART:20270307T040000Z
 DTEND:20270307T060000Z
 SUMMARY:NGHTMRE @ Knitting Factory - Spokane
@@ -2286,23 +1791,8 @@ TRIGGER:-P21D
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:fc1f0023c8ef@wenatchee-activities
-DTSTAMP:20261225T185513Z
-DTSTART:20270307T210000Z
-DTEND:20270307T230000Z
-SUMMARY:Mystic Pizza
-LOCATION:First Interstate Center for Arts\, Spokane
-DESCRIPTION:Not listed Mystic Pizza is a new musical based on the 1988 rom-com from MGM and screenwriter Amy Holden Jones . Adapted by Sandy Rustin \, with arrangements and orchestrations by Carmel Dean \, choreographed by Connor Gallagher \, and directed by Casey Hushion \, Mystic Pizza tells the story of three…\nhttps://www.broadwayspokane.com/events/detail/mystic-pizza
-URL:https://www.broadwayspokane.com/events/detail/mystic-pizza
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Get tickets: Mystic Pizza
-TRIGGER:-P21D
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:4c7abff58677@wenatchee-activities
-DTSTAMP:20261225T185513Z
+DTSTAMP:20261226T174930Z
 DTSTART:20270308T000000Z
 DTEND:20270308T020000Z
 SUMMARY:Black Jacket Symphony @ Martin Woldson Theater at the Fox
@@ -2317,7 +1807,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:58dffcf6bdca@wenatchee-activities
-DTSTAMP:20261225T185513Z
+DTSTAMP:20261226T174930Z
 DTSTART:20270310T050000Z
 DTEND:20270310T070000Z
 SUMMARY:Surfer Girl @ District Bar
@@ -2332,7 +1822,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:33e4d0d64a82@wenatchee-activities
-DTSTAMP:20261225T185513Z
+DTSTAMP:20261226T174930Z
 DTSTART:20270311T050000Z
 DTEND:20270311T070000Z
 SUMMARY:Bungalow Collect @ District Bar
@@ -2347,7 +1837,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:4775adb72bf0@wenatchee-activities
-DTSTAMP:20261225T185513Z
+DTSTAMP:20261226T174930Z
 DTSTART:20270312T030000Z
 DTEND:20270312T050000Z
 SUMMARY:Extermination Dismemberment @ The Big Dipper
@@ -2361,38 +1851,8 @@ TRIGGER:-P21D
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:fb2ab6011e8c@wenatchee-activities
-DTSTAMP:20261225T185513Z
-DTSTART:20270312T040000Z
-DTEND:20270312T070000Z
-SUMMARY:Gabriel Iglesias: The 1976 Tour
-LOCATION:Numerica Veterans Arena\, Spokane
-DESCRIPTION:$44.75 – $159.75 Gabriel “Fluffy” Iglesias has announced he will bring his new THE 1976 TOUR: A FLUFFY CELEBRATION to Numerica Veterans Arean in Spokane\, WA on Thursday\, March 11\, 2027. The tour will include all new material. Gabriel “Fluffy” Iglesias is one of the world’s most successful stand-up comedians and one…\nhttps://numericaarena.com/event.php?eventID=1433
-URL:https://numericaarena.com/event.php?eventID=1433
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Get tickets: Gabriel Iglesias: The 1976 Tour
-TRIGGER:-P21D
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:6c9af37f4b03@wenatchee-activities
-DTSTAMP:20261225T185513Z
-DTSTART:20270313T030000Z
-DTEND:20270313T043000Z
-SUMMARY:Justin Willman: One for the Ages Tour
-LOCATION:First Interstate Center for Arts\, Spokane
-DESCRIPTION:$48.00 – $285.50 Fresh oﬀ the release of Magic Lover—Netflix’s first-ever magic comedy special—Justin Willman is hitting the road with an all-new tour: One for the Ages\, and will be in Spokane on Friday\, March 12. Willman is best known as the star and creator of Netflix’s Magic for Humans and Magic Prank Show\,…\nhttps://firstinterstatecenter.org/event/justin-willman/
-URL:https://firstinterstatecenter.org/event/justin-willman/
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Get tickets: Justin Willman: One for the Ages Tour
-TRIGGER:-P21D
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:90ee75ca2146@wenatchee-activities
-DTSTAMP:20261225T185513Z
+DTSTAMP:20261226T174930Z
 DTSTART:20270313T040000Z
 DTEND:20270313T060000Z
 SUMMARY:Braxton Keith @ Knitting Factory - Spokane
@@ -2407,7 +1867,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:3952960f8e7f@wenatchee-activities
-DTSTAMP:20261225T185513Z
+DTSTAMP:20261226T174930Z
 DTSTART:20270313T040000Z
 DTEND:20270313T060000Z
 SUMMARY:Noah Gundersen @ District Bar
@@ -2422,7 +1882,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:d341ca2b8dc3@wenatchee-activities
-DTSTAMP:20261225T185513Z
+DTSTAMP:20261226T174930Z
 DTSTART:20270314T023000Z
 DTEND:20270314T043000Z
 SUMMARY:Nile @ Knitting Factory - Spokane
@@ -2436,23 +1896,8 @@ TRIGGER:-P21D
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:2780738b590e@wenatchee-activities
-DTSTAMP:20261225T185513Z
-DTSTART:20270314T033000Z
-DTEND:20270314T053000Z
-SUMMARY:Spokane Symphony: Star Wars vs. Star Trek
-LOCATION:Martin Woldson Theater at the Fox\, Spokane
-DESCRIPTION:Will the Force be with you\, or will you live long and prosper? The Spokane Symphony invites you to a cosmic clash of epic proportions as the legendary music of Star Wars and Star Trek go head-tohead on The Fox stage. From the iconic themes of John Williams to the thrilling scores of Michael…\nhttps://foxtheaterspokane.org/event/star-wars-vs-star-trek/
-URL:https://foxtheaterspokane.org/event/star-wars-vs-star-trek/
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Get tickets: Spokane Symphony: Star Wars vs. Star Trek
-TRIGGER:-P21D
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:2573af1fbc64@wenatchee-activities
-DTSTAMP:20261225T185513Z
+DTSTAMP:20261226T174930Z
 DTSTART:20270316T030000Z
 DTEND:20270316T050000Z
 SUMMARY:Jason Joshua @ District Bar
@@ -2467,7 +1912,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:b4f374d6a874@wenatchee-activities
-DTSTAMP:20261225T185513Z
+DTSTAMP:20261226T174930Z
 DTSTART:20270318T040000Z
 DTEND:20270318T060000Z
 SUMMARY:upon your dead body @ District Bar
@@ -2481,38 +1926,8 @@ TRIGGER:-P21D
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:d086df7943e6@wenatchee-activities
-DTSTAMP:20261225T185513Z
-DTSTART;VALUE=DATE:20270318
-DTEND;VALUE=DATE:20270319
-SUMMARY:2027 NCAA DI Men’s Basketball First & Second Rounds
-LOCATION:Numerica Veterans Arena\, Spokane
-DESCRIPTION:NCAA Division I Men’s Basketball tournament games.\nhttps://numericaarena.com/event.php?eventID=1502
-URL:https://numericaarena.com/event.php?eventID=1502
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Get tickets: 2027 NCAA DI Men’s Basketball First & Second Rounds
-TRIGGER:-P21D
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:ef2959ea6bd8@wenatchee-activities
-DTSTAMP:20261225T185513Z
-DTSTART;VALUE=DATE:20270318
-DTEND;VALUE=DATE:20270321
-SUMMARY:2027 NCAA® Division I Men’s Basketball Championship – First & Second Rounds
-LOCATION:Numerica Veterans Arena\, Spokane
-DESCRIPTION:$347.00 Experience the excitement in Spokane on March 18 & 20\, 2027 at Numerica Veterans Arena! The University of Idaho hosts the First and Second Rounds of the NCAA® Division I Men’s Basketball Championship. All-Session Tickets for First & Second Rounds Include: Session 1 | March 18 | 2 Games Session 2 |…\nhttps://numericaarena.com/event.php?eventID=1502
-URL:https://numericaarena.com/event.php?eventID=1502
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Get tickets: 2027 NCAA® Division I Men’s Basketball Championship – First & Second Rounds
-TRIGGER:-P21D
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:34f36b69d246@wenatchee-activities
-DTSTAMP:20261225T185513Z
+DTSTAMP:20261226T174930Z
 DTSTART;VALUE=DATE:20270318
 DTEND;VALUE=DATE:20270319
 SUMMARY:Tom Papa
@@ -2527,7 +1942,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:dc3ebe376a70@wenatchee-activities
-DTSTAMP:20261225T185513Z
+DTSTAMP:20261226T174930Z
 DTSTART;VALUE=DATE:20270320
 DTEND;VALUE=DATE:20270321
 SUMMARY:2027 NCAA Men's Basketball Tournament: 3PE Resale Session 3 (Time Subject to Change)
@@ -2541,23 +1956,8 @@ TRIGGER:-P21D
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:bdb4375ed8e3@wenatchee-activities
-DTSTAMP:20261225T185513Z
-DTSTART:20270321T023000Z
-DTEND:20270321T043000Z
-SUMMARY:Mateusz Plays Shostakovich
-LOCATION:Martin Woldson Theater at the Fox\, Spokane
-DESCRIPTION:Andy Akiho’s driving Translucent launches the program with propulsive rhythm and neon-lit energy. Concertmaster Mateusz Wolski takes the spotlight in Shostakovich’s gripping first Violin Concerto. The night ends with Dvořák’s sunlit Fifth Symphony\, music full of dance rhythms\, generosity of spirit…\nhttps://foxtheaterspokane.org/event/mateusz-plays-shostakovich/
-URL:https://foxtheaterspokane.org/event/mateusz-plays-shostakovich/
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Get tickets: Mateusz Plays Shostakovich
-TRIGGER:-P21D
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:d3149ee52bcd@wenatchee-activities
-DTSTAMP:20261225T185513Z
+DTSTAMP:20261226T174930Z
 DTSTART:20270321T030000Z
 DTEND:20270321T050000Z
 SUMMARY:Buena Vista Orchestra @ Bing Crosby Theater
@@ -2571,23 +1971,8 @@ TRIGGER:-P21D
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:d88947283265@wenatchee-activities
-DTSTAMP:20261225T185513Z
-DTSTART:20270321T220000Z
-DTEND:20270323T000000Z
-SUMMARY:Mateusz Plays Shostakovich
-LOCATION:Martin Woldson Theater at the Fox\, Spokane
-DESCRIPTION:Andy Akiho’s driving Translucent launches the program with propulsive rhythm and neon-lit energy. Concertmaster Mateusz Wolski takes the spotlight in Shostakovich’s gripping first Violin Concerto. The night ends with Dvořák’s sunlit Fifth Symphony\, music full of dance rhythms\, generosity of spirit…\nhttps://foxtheaterspokane.org/event/mateusz-plays-shostakovich/
-URL:https://foxtheaterspokane.org/event/mateusz-plays-shostakovich/
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Get tickets: Mateusz Plays Shostakovich
-TRIGGER:-P21D
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:f92c5c104dbc@wenatchee-activities
-DTSTAMP:20261225T185513Z
+DTSTAMP:20261226T174930Z
 DTSTART:20270323T023000Z
 DTEND:20270323T043000Z
 SUMMARY:Grace Potter @ Knitting Factory - Spokane
@@ -2602,7 +1987,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:c290439f8fe2@wenatchee-activities
-DTSTAMP:20261225T185513Z
+DTSTAMP:20261226T174930Z
 DTSTART:20270325T020000Z
 DTEND:20270325T040000Z
 SUMMARY:Leslie Odom\, Jr. @ First Interstate Center for the Arts
@@ -2617,7 +2002,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:24ef261b7005@wenatchee-activities
-DTSTAMP:20261225T185513Z
+DTSTAMP:20261226T174930Z
 DTSTART:20270327T010000Z
 DTEND:20270327T030000Z
 SUMMARY:Staind @ Numerica Veterans Arena
@@ -2631,23 +2016,8 @@ TRIGGER:-P21D
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:0c8bc23e9097@wenatchee-activities
-DTSTAMP:20261225T185513Z
-DTSTART:20270327T010000Z
-DTEND:20270327T060000Z
-SUMMARY:Staind: Break the Cycle 25th Anniversary Tour
-LOCATION:Numerica Veterans Arena\, Spokane
-DESCRIPTION:$52.33 – $164.08 Multi-platinum rock band Staind is celebrating the 25th anniversary of its landmark album Break the Cycle with a special anniversary tour\, coming to Numerica Veterans Arena on Friday\, March 26 at 6pm. The tour features Seether\, with special guests Hoobastank and Hinder\, bringing together some of…\nhttps://numericaarena.com/event.php?eventID=1635
-URL:https://numericaarena.com/event.php?eventID=1635
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Get tickets: Staind: Break the Cycle 25th Anniversary Tour
-TRIGGER:-P21D
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:6b5c2ca99bf6@wenatchee-activities
-DTSTAMP:20261225T185513Z
+DTSTAMP:20261226T174930Z
 DTSTART;VALUE=DATE:20270327
 DTEND;VALUE=DATE:20270328
 SUMMARY:POP GOES The 80s at Spokane Live
@@ -2662,7 +2032,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:afba97b03aeb@wenatchee-activities
-DTSTAMP:20261225T185513Z
+DTSTAMP:20261226T174930Z
 DTSTART:20270328T030000Z
 DTEND:20270328T050000Z
 SUMMARY:Cyclops @ Knitting Factory - Spokane
@@ -2677,7 +2047,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:8d38bcc83e52@wenatchee-activities
-DTSTAMP:20261225T185513Z
+DTSTAMP:20261226T174930Z
 DTSTART:20270329T040000Z
 DTEND:20270329T060000Z
 SUMMARY:Grieves @ The District
@@ -2692,7 +2062,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:748e52c5a8c6@wenatchee-activities
-DTSTAMP:20261225T185513Z
+DTSTAMP:20261226T174930Z
 DTSTART:20270330T040000Z
 DTEND:20270330T060000Z
 SUMMARY:Bella White @ District Bar
@@ -2706,23 +2076,8 @@ TRIGGER:-P21D
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:c50662113e87@wenatchee-activities
-DTSTAMP:20261225T185513Z
-DTSTART:20270331T020000Z
-DTEND:20270331T040000Z
-SUMMARY:Shucked
-LOCATION:First Interstate Center for Arts\, Spokane
-DESCRIPTION:Not listed Maizy and Beau are getting hitched\, when the corn that protects their small community starts to die. The town needs answers. But who will dare to venture beyond the borders of Cob County? Including the knockout songs ‘Woman of the World’\, ‘Somebody Will’ and ‘Independently Owned’\, this Broadway hit…\nhttps://www.broadwayspokane.com/events/detail/shucked
-URL:https://www.broadwayspokane.com/events/detail/shucked
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Get tickets: Shucked
-TRIGGER:-P21D
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:2745b4191145@wenatchee-activities
-DTSTAMP:20261225T185513Z
+DTSTAMP:20261226T174930Z
 DTSTART:20270331T030000Z
 DTEND:20270331T050000Z
 SUMMARY:Death from Above 1979 @ Knitting Factory - Spokane
@@ -2737,7 +2092,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:1e14e10e6333@wenatchee-activities
-DTSTAMP:20261225T185513Z
+DTSTAMP:20261226T174930Z
 DTSTART:20270331T030000Z
 DTEND:20270331T050000Z
 SUMMARY:Sicard Hollow @ District Bar
@@ -2752,7 +2107,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:1bafc53468c6@wenatchee-activities
-DTSTAMP:20261225T185513Z
+DTSTAMP:20261226T174930Z
 DTSTART:20270331T030000Z
 DTEND:20270331T050000Z
 SUMMARY:Willi Carlisle @ The Chameleon
@@ -2767,7 +2122,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:9d3a44b2483f@wenatchee-activities
-DTSTAMP:20261225T185513Z
+DTSTAMP:20261226T174930Z
 DTSTART;VALUE=DATE:20270331
 DTEND;VALUE=DATE:20270401
 SUMMARY:George Thorogood and The Destroyers at Northern Quest Casino - Pend Oreille Pavilion
@@ -2782,7 +2137,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:7300a83eb0e3@wenatchee-activities
-DTSTAMP:20261225T185513Z
+DTSTAMP:20261226T174930Z
 DTSTART:20270401T020000Z
 DTEND:20270401T040000Z
 SUMMARY:From Ashes to New @ Knitting Factory - Spokane
@@ -2796,23 +2151,8 @@ TRIGGER:-P21D
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:9226144e41ed@wenatchee-activities
-DTSTAMP:20261225T185513Z
-DTSTART:20270401T020000Z
-DTEND:20270401T040000Z
-SUMMARY:Shucked
-LOCATION:First Interstate Center for Arts\, Spokane
-DESCRIPTION:Not listed Maizy and Beau are getting hitched\, when the corn that protects their small community starts to die. The town needs answers. But who will dare to venture beyond the borders of Cob County? Including the knockout songs ‘Woman of the World’\, ‘Somebody Will’ and ‘Independently Owned’\, this Broadway hit…\nhttps://www.broadwayspokane.com/events/detail/shucked
-URL:https://www.broadwayspokane.com/events/detail/shucked
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Get tickets: Shucked
-TRIGGER:-P21D
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:91e8e2c0b9fe@wenatchee-activities
-DTSTAMP:20261225T185513Z
+DTSTAMP:20261226T174930Z
 DTSTART:20270401T023000Z
 DTEND:20270401T043000Z
 SUMMARY:George Thorogood @ Northern Quest Casino
@@ -2827,7 +2167,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:ae8117f5d670@wenatchee-activities
-DTSTAMP:20261225T185513Z
+DTSTAMP:20261226T174930Z
 DTSTART:20270401T023000Z
 DTEND:20270401T043000Z
 SUMMARY:Primer 55 @ The Big Dipper
@@ -2842,7 +2182,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:65bcd085461c@wenatchee-activities
-DTSTAMP:20261225T185513Z
+DTSTAMP:20261226T174930Z
 DTSTART;VALUE=DATE:20270401
 DTEND;VALUE=DATE:20270402
 SUMMARY:Mammoth @ Pend Oreille Pavilion\, Northern Quest Resort & Casino
@@ -2857,7 +2197,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:949b6a3cd74b@wenatchee-activities
-DTSTAMP:20261225T185513Z
+DTSTAMP:20261226T174930Z
 DTSTART;VALUE=DATE:20270401
 DTEND;VALUE=DATE:20270402
 SUMMARY:Riley Green\, Muscadine Bloodline\, Jake Worthington & Hannah McFarland - Spokane\, WA
@@ -2871,23 +2211,8 @@ TRIGGER:-P21D
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:9e7ba56302c3@wenatchee-activities
-DTSTAMP:20261225T185513Z
-DTSTART:20270402T020000Z
-DTEND:20270402T060000Z
-SUMMARY:Riley Green -That’s Just Me Tour
-LOCATION:Numerica Veterans Arena\, Spokane
-DESCRIPTION:$59.24 Riley Green is coming to Numerica Veterans Arena on April 1 for the That’s Just Me Tour with special guests Muscadine Bloodline\, Jake Worthington & Hannah McFarland!\nhttps://numericaarena.com/event.php?eventID=1633
-URL:https://numericaarena.com/event.php?eventID=1633
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Get tickets: Riley Green -That’s Just Me Tour
-TRIGGER:-P21D
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:ca842ea863aa@wenatchee-activities
-DTSTAMP:20261225T185513Z
+DTSTAMP:20261226T174930Z
 DTSTART:20270402T020000Z
 DTEND:20270402T040000Z
 SUMMARY:Riley Green @ Numerica Veterans Arena
@@ -2902,7 +2227,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:87dbd8465fa8@wenatchee-activities
-DTSTAMP:20261225T185513Z
+DTSTAMP:20261226T174930Z
 DTSTART:20270402T023000Z
 DTEND:20270402T043000Z
 SUMMARY:Thrailkill @ Northern Quest Casino
@@ -2917,7 +2242,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:6be9c0da5e53@wenatchee-activities
-DTSTAMP:20261225T185513Z
+DTSTAMP:20261226T174930Z
 DTSTART:20270402T040000Z
 DTEND:20270402T060000Z
 SUMMARY:Weatherday @ District Bar
@@ -2931,23 +2256,8 @@ TRIGGER:-P21D
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:5475a14282ae@wenatchee-activities
-DTSTAMP:20261225T185513Z
-DTSTART;VALUE=DATE:20270402
-DTEND;VALUE=DATE:20270403
-SUMMARY:GZA - Liquid Swords Live!
-LOCATION:Knitting Factory - Spokane\, Spokane
-DESCRIPTION:https://allevents.in/spokane/gza-liquid-swords-live/210001482193138
-URL:https://allevents.in/spokane/gza-liquid-swords-live/210001482193138
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Get tickets: GZA - Liquid Swords Live!
-TRIGGER:-P21D
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:7448a81ac19a@wenatchee-activities
-DTSTAMP:20261225T185513Z
+DTSTAMP:20261226T174930Z
 DTSTART:20270403T020000Z
 DTEND:20270403T040000Z
 SUMMARY:Diamond Rio @ Spokane Live\, Spokane Tribe Casino
@@ -2962,7 +2272,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2cb316ac3951@wenatchee-activities
-DTSTAMP:20261225T185513Z
+DTSTAMP:20261226T174930Z
 DTSTART:20270403T030000Z
 DTEND:20270403T050000Z
 SUMMARY:GZA @ Knitting Factory - Spokane
@@ -2977,7 +2287,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:a1873e021425@wenatchee-activities
-DTSTAMP:20261225T185513Z
+DTSTAMP:20261226T174930Z
 DTSTART:20270403T030000Z
 DTEND:20270403T050000Z
 SUMMARY:GZA/Genius @ Knitting Factory - Spokane
@@ -2992,13 +2302,13 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:1b1d7996ac06@wenatchee-activities
-DTSTAMP:20261225T185513Z
-DTSTART:20270404T023000Z
-DTEND:20270404T044500Z
+DTSTAMP:20261226T174930Z
+DTSTART;VALUE=DATE:20270403
+DTEND;VALUE=DATE:20270405
 SUMMARY:Shen Yun
-LOCATION:First Interstate Center for Arts\, Spokane
-DESCRIPTION:$96 – $177 All New Every Year! Shen Yun’s grand production immerses you in stories and legends reaching back to the most distant past. It’s a world where maidens danced with ethereal grace and generals fought with explosive athleticism\, where timeless tales of valor and virtue were born\, and where heaven and…\nhttps://firstinterstatecenter.org/event/shen-yun-24/
-URL:https://firstinterstatecenter.org/event/shen-yun-24/
+LOCATION:First Interstate Center for the Arts\, Spokane
+DESCRIPTION:https://allevents.in/spokane/shen-yun/210008047749397
+URL:https://allevents.in/spokane/shen-yun/210008047749397
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Get tickets: Shen Yun
@@ -3007,7 +2317,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:64806abd6281@wenatchee-activities
-DTSTAMP:20261225T185513Z
+DTSTAMP:20261226T174930Z
 DTSTART:20270404T030000Z
 DTEND:20270404T050000Z
 SUMMARY:Sullivan King @ Knitting Factory - Spokane
@@ -3021,23 +2331,8 @@ TRIGGER:-P21D
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:792dfeb3b4fa@wenatchee-activities
-DTSTAMP:20261225T185513Z
-DTSTART:20270404T210000Z
-DTEND:20270404T233000Z
-SUMMARY:Shen Yun
-LOCATION:First Interstate Center for Arts\, Spokane
-DESCRIPTION:$96 – $177 All New Every Year! Shen Yun’s grand production immerses you in stories and legends reaching back to the most distant past. It’s a world where maidens danced with ethereal grace and generals fought with explosive athleticism\, where timeless tales of valor and virtue were born\, and where heaven and…\nhttps://firstinterstatecenter.org/event/shen-yun-24/
-URL:https://firstinterstatecenter.org/event/shen-yun-24/
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Get tickets: Shen Yun
-TRIGGER:-P21D
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:999e2d7475dc@wenatchee-activities
-DTSTAMP:20261225T185513Z
+DTSTAMP:20261226T174930Z
 DTSTART;VALUE=DATE:20270409
 DTEND;VALUE=DATE:20270410
 SUMMARY:Ginuwine & Montell Jordan at Spokane Live
@@ -3052,7 +2347,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:173d9bdf33c9@wenatchee-activities
-DTSTAMP:20261225T185513Z
+DTSTAMP:20261226T174930Z
 DTSTART:20270409T180000Z
 DTEND:20270409T200000Z
 SUMMARY:Ginuwine @ Spokane Live\, Spokane Tribe Casino
@@ -3066,23 +2361,8 @@ TRIGGER:-P21D
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:93fcd7f507d1@wenatchee-activities
-DTSTAMP:20261225T185513Z
-DTSTART:20270411T023000Z
-DTEND:20270411T043000Z
-SUMMARY:Cirque de la Symphonie
-LOCATION:Martin Woldson Theater at the Fox\, Spokane
-DESCRIPTION:The Spokane Symphony joins forces with the acclaimed Cirque de la Symphonie for a breathtaking\, family-friendly spectacle. Choreographed to a stunning selection of classical masterpieces and contemporary favorites\, aerial flyers\, contortionists\, jugglers\, and strongmen will achieve the seemingly…\nhttps://foxtheaterspokane.org/event/cirque-de-la-symphonie/
-URL:https://foxtheaterspokane.org/event/cirque-de-la-symphonie/
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Get tickets: Cirque de la Symphonie
-TRIGGER:-P21D
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:9baf3b3e25c8@wenatchee-activities
-DTSTAMP:20261225T185513Z
+DTSTAMP:20261226T174930Z
 DTSTART:20270411T030000Z
 DTEND:20270411T050000Z
 SUMMARY:Mudhoney @ District Bar
@@ -3097,7 +2377,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:3a70475fb097@wenatchee-activities
-DTSTAMP:20261225T185513Z
+DTSTAMP:20261226T174930Z
 DTSTART;VALUE=DATE:20270411
 DTEND;VALUE=DATE:20270412
 SUMMARY:Anna Ash @ The Chameleon
@@ -3112,7 +2392,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:7ad86ca850e5@wenatchee-activities
-DTSTAMP:20261225T185513Z
+DTSTAMP:20261226T174930Z
 DTSTART:20270415T003000Z
 DTEND:20270415T023000Z
 SUMMARY:Dominick Antonelli @ ZOLA
@@ -3127,7 +2407,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:932329916aa1@wenatchee-activities
-DTSTAMP:20261225T185513Z
+DTSTAMP:20261226T174930Z
 DTSTART;VALUE=DATE:20270416
 DTEND;VALUE=DATE:20270417
 SUMMARY:August Burns Red: Season of Surrender Tour
@@ -3142,7 +2422,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:7cdb37a20eb8@wenatchee-activities
-DTSTAMP:20261225T185513Z
+DTSTAMP:20261226T174930Z
 DTSTART:20270417T020000Z
 DTEND:20270417T040000Z
 SUMMARY:August Burns Red @ Knitting Factory - Spokane
@@ -3157,7 +2437,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:a7ef153f81ff@wenatchee-activities
-DTSTAMP:20261225T185513Z
+DTSTAMP:20261226T174930Z
 DTSTART:20270419T020000Z
 DTEND:20270419T040000Z
 SUMMARY:Apocalyptica @ Knitting Factory - Spokane
@@ -3172,7 +2452,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:f0f6979a3922@wenatchee-activities
-DTSTAMP:20261225T185513Z
+DTSTAMP:20261226T174930Z
 DTSTART:20270424T020000Z
 DTEND:20270424T040000Z
 SUMMARY:Craig Morgan @ Spokane Live\, Spokane Tribe Casino
@@ -3187,7 +2467,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:0a9786ed39e6@wenatchee-activities
-DTSTAMP:20261225T185513Z
+DTSTAMP:20261226T174930Z
 DTSTART;VALUE=DATE:20270424
 DTEND;VALUE=DATE:20270425
 SUMMARY:Shlump @ The Red Room
@@ -3202,7 +2482,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:04686708cb88@wenatchee-activities
-DTSTAMP:20261225T185513Z
+DTSTAMP:20261226T174930Z
 DTSTART:20270425T040000Z
 DTEND:20270425T060000Z
 SUMMARY:Warlord Colossus @ The District
@@ -3216,38 +2496,8 @@ TRIGGER:-P21D
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:038e33904e90@wenatchee-activities
-DTSTAMP:20261225T185513Z
-DTSTART:20270428T020000Z
-DTEND:20270428T040000Z
-SUMMARY:SIX
-LOCATION:First Interstate Center for Arts\, Spokane
-DESCRIPTION:Not listed From Tudor Queens to Pop Icons\, the SIX wives of Henry VIII take the microphone to remix five hundred years of historical heartbreak into a Euphoric Celebration of 21st century girl power! This new original musical is the global sensation that everyone is losing their head over! The New York Times…\nhttps://www.broadwayspokane.com/events/detail/six-2026
-URL:https://www.broadwayspokane.com/events/detail/six-2026
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Get tickets: SIX
-TRIGGER:-P21D
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:8ac51aa1d9a2@wenatchee-activities
-DTSTAMP:20261225T185513Z
-DTSTART:20270429T020000Z
-DTEND:20270429T040000Z
-SUMMARY:SIX
-LOCATION:First Interstate Center for Arts\, Spokane
-DESCRIPTION:Not listed From Tudor Queens to Pop Icons\, the SIX wives of Henry VIII take the microphone to remix five hundred years of historical heartbreak into a Euphoric Celebration of 21st century girl power! This new original musical is the global sensation that everyone is losing their head over! The New York Times…\nhttps://www.broadwayspokane.com/events/detail/six-2026
-URL:https://www.broadwayspokane.com/events/detail/six-2026
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Get tickets: SIX
-TRIGGER:-P21D
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:6bd16f9c60f2@wenatchee-activities
-DTSTAMP:20261225T185513Z
+DTSTAMP:20261226T174930Z
 DTSTART:20270429T030000Z
 DTEND:20270429T050000Z
 SUMMARY:Magenta Wave @ District Bar
@@ -3261,23 +2511,8 @@ TRIGGER:-P21D
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:fb0f2692c4f0@wenatchee-activities
-DTSTAMP:20261225T185513Z
-DTSTART:20270501T020000Z
-DTEND:20270501T050000Z
-SUMMARY:The Thorn
-LOCATION:First Interstate Center for Arts\, Spokane
-DESCRIPTION:$48.59 – $189.49 The Thorn tells the epic story of God’s love for the world and the spiritual battle for all humanity. The story of Christ is presented in an immersive show with music\, drama\, aerial acts\, movement arts\, modern dance\, and special effects. Witnessed live by more than 1 million people over 30 years\,…\nhttps://firstinterstatecenter.org/event/the-thorn/
-URL:https://firstinterstatecenter.org/event/the-thorn/
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Get tickets: The Thorn
-TRIGGER:-P21D
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:2ac699064f99@wenatchee-activities
-DTSTAMP:20261225T185513Z
+DTSTAMP:20261226T174930Z
 DTSTART:20270501T020000Z
 DTEND:20270501T040000Z
 SUMMARY:Third Day @ First Interstate Center for the Arts
@@ -3291,8 +2526,23 @@ TRIGGER:-P21D
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:fb0f2692c4f0@wenatchee-activities
+DTSTAMP:20261226T174930Z
+DTSTART:20270501T020000Z
+DTEND:20270501T040000Z
+SUMMARY:Thorn @ First Interstate Center for the Arts
+LOCATION:First Interstate Center for the Arts\, Spokane
+DESCRIPTION:Thorn at First Interstate Center for the Arts at 2027-04-30T19:00:00-0700\nhttp://www.songkick.com/concerts/43570736-thorn-at-first-interstate-center-for-the-arts?utm_medium=organic&utm_source=microformat
+URL:http://www.songkick.com/concerts/43570736-thorn-at-first-interstate-center-for-the-arts?utm_medium=organic&utm_source=microformat
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Get tickets: Thorn @ First Interstate Center for the Arts
+TRIGGER:-P21D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:ad1a6782e742@wenatchee-activities
-DTSTAMP:20261225T185513Z
+DTSTAMP:20261226T174930Z
 DTSTART:20270501T023000Z
 DTEND:20270501T043000Z
 SUMMARY:Cody Fry @ The Fox
@@ -3307,7 +2557,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:0988af38c54a@wenatchee-activities
-DTSTAMP:20261225T185513Z
+DTSTAMP:20261226T174930Z
 DTSTART:20270501T040000Z
 DTEND:20270501T060000Z
 SUMMARY:Martin Sexton @ District Bar
@@ -3322,7 +2572,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:9b5e8f55aa81@wenatchee-activities
-DTSTAMP:20261225T185513Z
+DTSTAMP:20261226T174930Z
 DTSTART:20270502T030000Z
 DTEND:20270502T050000Z
 SUMMARY:Snotty Nose Rez Kids @ The Chameleon
@@ -3336,23 +2586,8 @@ TRIGGER:-P21D
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:d85804a1c1b1@wenatchee-activities
-DTSTAMP:20261225T185513Z
-DTSTART:20270502T160000Z
-DTEND:20270502T190000Z
-SUMMARY:Bloomsday Run
-LOCATION:Riverside Start Line\, Spokane
-DESCRIPTION:$30 – $50 Bloomsday: Spokane’s iconic annual 12K race\, organized by the Lilac Bloomsday Association\, attracts thousands each May. Since 1977\, it’s been a beloved tradition fostering health\, fitness\, and community spirit. The challenging course winds through scenic streets\, showcasing landmarks and providing…\nhttps://bloomsdayrun.org/
-URL:https://bloomsdayrun.org/
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Get tickets: Bloomsday Run
-TRIGGER:-P21D
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:022cab7763bb@wenatchee-activities
-DTSTAMP:20261225T185513Z
+DTSTAMP:20261226T174930Z
 DTSTART:20270504T013000Z
 DTEND:20270504T033000Z
 SUMMARY:Carnifex @ Knitting Factory - Spokane
@@ -3367,7 +2602,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:102c1a8a8c22@wenatchee-activities
-DTSTAMP:20261225T185513Z
+DTSTAMP:20261226T174930Z
 DTSTART;VALUE=DATE:20270504
 DTEND;VALUE=DATE:20270508
 SUMMARY:Junior Livestock Show of Spokane
@@ -3382,7 +2617,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:0c7bb5e453e3@wenatchee-activities
-DTSTAMP:20261225T185513Z
+DTSTAMP:20261226T174930Z
 DTSTART:20270505T030000Z
 DTEND:20270505T050000Z
 SUMMARY:Kaitlin Butts @ Knitting Factory - Spokane
@@ -3396,38 +2631,8 @@ TRIGGER:-P21D
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:1b438eb91327@wenatchee-activities
-DTSTAMP:20261225T185513Z
-DTSTART:20270507T170000Z
-DTEND:20270508T023000Z
-SUMMARY:Family Fun Fair & ANHPI Heritage Festival
-LOCATION:Riverfront Park\, Spokane
-DESCRIPTION:The nonprofit organization Spokane United We Stand is proud to host the 6th Asian Native Hawaiian Pacific Islander Heritage Festival alongside the 15th Annual Family Fun Fair on Saturday\, May 9\, 2026\, at Riverfront Park immediately following the Junior Lilac Parade in Spokane. The Family Fun Fair…\nhttps://www.facebook.com/events/915415631277492?post_id=963547786464276&amp\;acontext=%7B%22event_action_history%22%3A[%7B%22surface%22%3A%22user_timeline%22%7D%2C%7B%22mechanism%22%3A%22footer_attachment%22%2C%22surface%22%3A%22newsfeed%22%7D]%2C%22ref_notif_type%22%3Anull%7D
-URL:https://www.facebook.com/events/915415631277492?post_id=963547786464276&amp;acontext=%7B%22event_action_history%22%3A[%7B%22surface%22%3A%22user_timeline%22%7D%2C%7B%22mechanism%22%3A%22footer_attachment%22%2C%22surface%22%3A%22newsfeed%22%7D]%2C%22ref_notif_type%22%3Anull%7D
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Get tickets: Family Fun Fair & ANHPI Heritage Festival
-TRIGGER:-P21D
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:b5748cb68025@wenatchee-activities
-DTSTAMP:20261225T185513Z
-DTSTART:20270508T170000Z
-DTEND:20270509T023000Z
-SUMMARY:Family Fun Fair & ANHPI Heritage Festival
-LOCATION:Riverfront Park\, Spokane
-DESCRIPTION:The nonprofit organization Spokane United We Stand is proud to host the 6th Asian Native Hawaiian Pacific Islander Heritage Festival alongside the 15th Annual Family Fun Fair on Saturday\, May 9\, 2026\, at Riverfront Park immediately following the Junior Lilac Parade in Spokane. The Family Fun Fair…\nhttps://www.facebook.com/events/915415631277492?post_id=963547786464276&amp\;acontext=%7B%22event_action_history%22%3A[%7B%22surface%22%3A%22user_timeline%22%7D%2C%7B%22mechanism%22%3A%22footer_attachment%22%2C%22surface%22%3A%22newsfeed%22%7D]%2C%22ref_notif_type%22%3Anull%7D
-URL:https://www.facebook.com/events/915415631277492?post_id=963547786464276&amp;acontext=%7B%22event_action_history%22%3A[%7B%22surface%22%3A%22user_timeline%22%7D%2C%7B%22mechanism%22%3A%22footer_attachment%22%2C%22surface%22%3A%22newsfeed%22%7D]%2C%22ref_notif_type%22%3Anull%7D
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Get tickets: Family Fun Fair & ANHPI Heritage Festival
-TRIGGER:-P21D
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:7957ac38572f@wenatchee-activities
-DTSTAMP:20261225T185513Z
+DTSTAMP:20261226T174930Z
 DTSTART:20270509T030000Z
 DTEND:20270509T050000Z
 SUMMARY:Cavetown @ Knitting Factory - Spokane
@@ -3442,7 +2647,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fc1932b74255@wenatchee-activities
-DTSTAMP:20261225T185513Z
+DTSTAMP:20261226T174930Z
 DTSTART:20270510T020000Z
 DTEND:20270510T040000Z
 SUMMARY:The Barbarians of California @ Knitting Factory - Spokane
@@ -3457,7 +2662,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:7cec9015843b@wenatchee-activities
-DTSTAMP:20261225T185513Z
+DTSTAMP:20261226T174930Z
 DTSTART:20270513T040000Z
 DTEND:20270513T060000Z
 SUMMARY:The Arcadian Wild @ District Bar
@@ -3471,38 +2676,8 @@ TRIGGER:-P21D
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:8004213cefc5@wenatchee-activities
-DTSTAMP:20261225T185513Z
-DTSTART:20270513T183000Z
-DTEND:20270513T203000Z
-SUMMARY:All City Civic and Military Luncheon
-LOCATION:Centennial Hotel\, Spokane
-DESCRIPTION:$55 – $475 Join us for the All City Civic & Military Luncheon\, a longstanding Spokane Lilac Festival tradition honoring civic leaders\, military representatives\, first responders\, and distinguished guests from throughout the region. This luncheon celebrates service\, leadership\, and community pride.\nhttps://secure.qgiv.com/for/hostingpackages/event/2026accml/
-URL:https://secure.qgiv.com/for/hostingpackages/event/2026accml/
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Get tickets: All City Civic and Military Luncheon
-TRIGGER:-P21D
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:7bbf3877e4cb@wenatchee-activities
-DTSTAMP:20261225T185513Z
-DTSTART:20270515T003000Z
-DTEND:20270515T040000Z
-SUMMARY:Spokane Lilac Festival President’s Gala
-LOCATION:Centennial Hotel\, Spokane
-DESCRIPTION:$125 – $960 Join us for the President’s Gala\, the Spokane Lilac Festival’s premier evening of celebration and recognition. Guests will enjoy an elegant night of dinner\, entertainment\, and a formal program alongside representatives from visiting festivals throughout the Pacific Northwest\, honoring the…\nhttps://secure.qgiv.com/for/hostingpackages/event/2026gala/
-URL:https://secure.qgiv.com/for/hostingpackages/event/2026gala/
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Get tickets: Spokane Lilac Festival President’s Gala
-TRIGGER:-P21D
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:fcae30a3ed8b@wenatchee-activities
-DTSTAMP:20261225T185513Z
+DTSTAMP:20261226T174930Z
 DTSTART:20270515T020000Z
 DTEND:20270515T040000Z
 SUMMARY:Gianmarco Soresi @ Martin Woldson Theater at the Fox
@@ -3516,68 +2691,8 @@ TRIGGER:-P21D
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:f1c059a36999@wenatchee-activities
-DTSTAMP:20261225T185513Z
-DTSTART:20270515T160000Z
-DTEND:20270515T210000Z
-SUMMARY:Cruzin’ the Falls Car Show
-LOCATION:Downtown Spokane Partnership Offices\, Spokane
-DESCRIPTION:$20 Kick off parade day with a stroll through downtown Spokane at Cruizin’ the Falls\, a vibrant showcase of classic cars\, muscle cars\, hot rods\, and custom builds. Held along Spokane Falls Boulevard as part of the Spokane Lilac Festival\, this free\, family-friendly event invites visitors to explore rows…\nhttps://spokanelilacfestival.org/cruzin-the-falls-car-show/
-URL:https://spokanelilacfestival.org/cruzin-the-falls-car-show/
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Get tickets: Cruzin’ the Falls Car Show
-TRIGGER:-P21D
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:92c3afb7747e@wenatchee-activities
-DTSTAMP:20261225T185513Z
-DTSTART:20270515T180000Z
-DTEND:20270516T053000Z
-SUMMARY:Lilac Marketplace
-LOCATION:Wall Street Festival Street\, Spokane
-DESCRIPTION:The Spokane Lilac Festival Marketplace is a vibrant outdoor market held in the heart of Spokane on Parade Day. Located along Howard and Wall Street in Downtown Spokane\, the marketplace brings together local artisans\, crafters\, food vendors\, and community organizations to showcase the spirit and…\nhttps://spokanelilacfestival.org/lilac-marketplace/
-URL:https://spokanelilacfestival.org/lilac-marketplace/
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Get tickets: Lilac Marketplace
-TRIGGER:-P21D
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:5ccdd9d30586@wenatchee-activities
-DTSTAMP:20261225T185513Z
-DTSTART:20270515T200000Z
-DTEND:20270516T000000Z
-SUMMARY:Spokane Lilac Festival Brewfest
-LOCATION:Gesa Pavilion at Riverfront\, Spokane
-DESCRIPTION:$35 Raise a glass at the Spokane Lilac Festival Brewfest\, a high-energy celebration of the Inland Northwest’s craft beer scene. Held at the Spokane Pavilion\, this 21+ event brings together more than 30 regional breweries for an afternoon of tastings\, live music\, and community connection. Guests can…\nhttps://www.axs.com/events/1380776/2026-spokane-lilac-brewfest-tickets
-URL:https://www.axs.com/events/1380776/2026-spokane-lilac-brewfest-tickets
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Get tickets: Spokane Lilac Festival Brewfest
-TRIGGER:-P21D
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:6f7c499aca4a@wenatchee-activities
-DTSTAMP:20261225T185513Z
-DTSTART:20270517T150000Z
-DTEND:20270522T000000Z
-SUMMARY:Spokane Craft Beer Week
-LOCATION:Downtown Wide\, Spokane
-DESCRIPTION:Come on downtown to try the local breweries during Spokane Craft Beer Week! Click the link to see all downtown Spokane participating locations.\nhttps://spokanecraftbeerweek.com/
-URL:https://spokanecraftbeerweek.com/
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Get tickets: Spokane Craft Beer Week
-TRIGGER:-P21D
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:f4a697fd07a6@wenatchee-activities
-DTSTAMP:20261225T185513Z
+DTSTAMP:20261226T174930Z
 DTSTART;VALUE=DATE:20270521
 DTEND;VALUE=DATE:20270522
 SUMMARY:STR Wealth Builders Replay Pass 2026 and Early Bird tickets 2027
@@ -3591,8 +2706,23 @@ TRIGGER:-P21D
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:4a781cc50846@wenatchee-activities
+DTSTAMP:20261226T174930Z
+DTSTART;VALUE=DATE:20270522
+DTEND;VALUE=DATE:20270523
+SUMMARY:Spokane 90s vs Y2K Bar Crawl 2027
+LOCATION:Fast Eddies\, Spokane
+DESCRIPTION:$13 \nhttps://happeningnext.com/event/spokane-90s-vs-y2k-bar-crawl-2027-eid1ef0l9bef42r
+URL:https://happeningnext.com/event/spokane-90s-vs-y2k-bar-crawl-2027-eid1ef0l9bef42r
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Get tickets: Spokane 90s vs Y2K Bar Crawl 2027
+TRIGGER:-P21D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:e5934194c998@wenatchee-activities
-DTSTAMP:20261225T185513Z
+DTSTAMP:20261226T174930Z
 DTSTART;VALUE=DATE:20270522
 DTEND;VALUE=DATE:20270523
 SUMMARY:Whitney Cummings at Spokane Tribe Casino
@@ -3607,7 +2737,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:994036b97a57@wenatchee-activities
-DTSTAMP:20261225T185513Z
+DTSTAMP:20261226T174930Z
 DTSTART:20270523T020000Z
 DTEND:20270523T040000Z
 SUMMARY:Jon Pardi @ Numerica Veterans Arena
@@ -3621,23 +2751,8 @@ TRIGGER:-P21D
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:1109e2856b45@wenatchee-activities
-DTSTAMP:20261225T185513Z
-DTSTART:20270523T020000Z
-DTEND:20270523T060000Z
-SUMMARY:Jon Pardi: The Gamblin’ Man Tour
-LOCATION:Numerica Veterans Arena\, Spokane
-DESCRIPTION:$42.25 – $167.00 Multi-Platinum country music hitmaker Jon Pardi is bringing his Gamblin’ Man Tour to Numerica Veterans Arena on Saturday\, May 22\, 2027\, with special guests Alexandra Kay and Sadie Bass. The Gamblin’ Man Tour showcases Pardi’s signature blend of traditional country\, roaring guitars\, fiddle\, steel…\nhttps://numericaarena.com/event.php?eventID=1643
-URL:https://numericaarena.com/event.php?eventID=1643
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Get tickets: Jon Pardi: The Gamblin’ Man Tour
-TRIGGER:-P21D
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:11488ee43c55@wenatchee-activities
-DTSTAMP:20261225T185513Z
+DTSTAMP:20261226T174930Z
 DTSTART:20270527T020000Z
 DTEND:20270527T040000Z
 SUMMARY:Mark Winters @ ZOLA
@@ -3652,7 +2767,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2f595b4c0426@wenatchee-activities
-DTSTAMP:20261225T185513Z
+DTSTAMP:20261226T174930Z
 DTSTART:20270527T023000Z
 DTEND:20270527T043000Z
 SUMMARY:Bunt @ Northern Quest Casino
@@ -3667,7 +2782,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:a57cdb65d7d8@wenatchee-activities
-DTSTAMP:20261225T185513Z
+DTSTAMP:20261226T174930Z
 DTSTART;VALUE=DATE:20270529
 DTEND;VALUE=DATE:20270530
 SUMMARY:Matchbox Twenty - 30
@@ -3682,7 +2797,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:baa649401a13@wenatchee-activities
-DTSTAMP:20261225T185513Z
+DTSTAMP:20261226T174930Z
 DTSTART:20270530T023000Z
 DTEND:20270530T043000Z
 SUMMARY:Matchbox Twenty @ BECU Live Outdoor Venue
@@ -3696,53 +2811,8 @@ TRIGGER:-P21D
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:68ea1fc0442e@wenatchee-activities
-DTSTAMP:20261225T185513Z
-DTSTART:20270605T190000Z
-DTEND:20270605T210000Z
-SUMMARY:Hot Wheels Stunt Show
-LOCATION:Numerica Veterans Arena\, Spokane
-DESCRIPTION:$21.09 – $66.52 Hot Wheels Stunt Show is coming to Spokane on Saturday\, June 5 – Sunday\, June 6 at Numerica Veterans Arena. Watch as world-class drivers take Hot Wheels vehicles through a series of stunt challenges\, with each competition getting more difficult and even more epic. Witness iconic Hot Wheels cars\,…\nhttps://numericaarena.com/event.php?eventID=1636
-URL:https://numericaarena.com/event.php?eventID=1636
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Get tickets: Hot Wheels Stunt Show
-TRIGGER:-P21D
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:e8a502e57d06@wenatchee-activities
-DTSTAMP:20261225T185513Z
-DTSTART:20270606T090000Z
-DTEND:20270607T230000Z
-SUMMARY:Hot Wheels Stunt Show
-LOCATION:Numerica Veterans Arena\, Spokane
-DESCRIPTION:$21.09 – $66.52 Hot Wheels Stunt Show is coming to Spokane on Saturday\, June 5 – Sunday\, June 6 at Numerica Veterans Arena. Watch as world-class drivers take Hot Wheels vehicles through a series of stunt challenges\, with each competition getting more difficult and even more epic. Witness iconic Hot Wheels cars\,…\nhttps://numericaarena.com/event.php?eventID=1636
-URL:https://numericaarena.com/event.php?eventID=1636
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Get tickets: Hot Wheels Stunt Show
-TRIGGER:-P21D
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:09d8e512649a@wenatchee-activities
-DTSTAMP:20261225T185513Z
-DTSTART:20270612T190000Z
-DTEND:20270613T010000Z
-SUMMARY:Spokane Pride Parade & Festival
-LOCATION:Gesa Pavilion at Riverfront\, Spokane
-DESCRIPTION:FREE Main Day is Saturday the 13th\, with the parade kicking off at Noon flowing directly into Riverfront Park and the Pride Festival! Check out our 5 stages\, hundreds of performers\, tens of thousands of attendees\, 250 vendors\, the annual ‘Two Spirit Powwow\,’ 2 beverage gardens\, and so much more!!! We…\nhttps://www.spokanepride.org/pride2026
-URL:https://www.spokanepride.org/pride2026
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Get tickets: Spokane Pride Parade & Festival
-TRIGGER:-P21D
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:8a2ebe21520e@wenatchee-activities
-DTSTAMP:20261225T185513Z
+DTSTAMP:20261226T174930Z
 DTSTART:20270619T020000Z
 DTEND:20270619T040000Z
 SUMMARY:Cody Jinks @ Gesa Pavilion
@@ -3757,7 +2827,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:22469314f185@wenatchee-activities
-DTSTAMP:20261225T185513Z
+DTSTAMP:20261226T174930Z
 DTSTART:20270619T020000Z
 DTEND:20270619T040000Z
 SUMMARY:INFEKT @ Knitting Factory - Spokane
@@ -3772,7 +2842,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:bf4c7261e011@wenatchee-activities
-DTSTAMP:20261225T185513Z
+DTSTAMP:20261226T174930Z
 DTSTART:20270619T030000Z
 DTEND:20270619T050000Z
 SUMMARY:roi @ Knitting Factory - Spokane
@@ -3786,23 +2856,8 @@ TRIGGER:-P21D
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:69676e2045e9@wenatchee-activities
-DTSTAMP:20261225T185513Z
-DTSTART;VALUE=DATE:20270626
-DTEND;VALUE=DATE:20270628
-SUMMARY:Spokane Hoopfest
-LOCATION:Downtown Wide\, Spokane
-DESCRIPTION:Spokane Hoopfest is the largest 3-on-3 outdoor basketball tournament in the world—over 6\,000 teams\, 3\,000 volunteers\, 225\,000 fans\, and 450 courts spanning 45 city blocks! Beyond basketball\, it is an outdoor festival with shopping\, food\, and interactive entertainment.\nhttps://www.spokanehoopfest.net/
-URL:https://www.spokanehoopfest.net/
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Get tickets: Spokane Hoopfest
-TRIGGER:-P21D
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:9022fc099bf7@wenatchee-activities
-DTSTAMP:20261225T185513Z
+DTSTAMP:20261226T174930Z
 DTSTART:20270627T020000Z
 DTEND:20270627T040000Z
 SUMMARY:Uncle Strut @ The Chameleon
@@ -3816,23 +2871,8 @@ TRIGGER:-P21D
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:24269ef009f6@wenatchee-activities
-DTSTAMP:20261225T185513Z
-DTSTART:20270703T020000Z
-DTEND:20270703T043000Z
-SUMMARY:World Ballet Company: Swan Lake
-LOCATION:First Interstate Center for Arts\, Spokane
-DESCRIPTION:$56.25 – $119 The legendary tale of Swan Lake takes flight in a breathtaking production from World Ballet Company\, as fate and magic entwine in a timeless battle between good and evil. Featuring a cast of 50 international dancers\, over 150 radiant hand-sewn costumes\, and stunning hand-crafted sets\, this…\nhttps://firstinterstatecenter.org/event/world-ballet-company-swan-lake/
-URL:https://firstinterstatecenter.org/event/world-ballet-company-swan-lake/
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Get tickets: World Ballet Company: Swan Lake
-TRIGGER:-P21D
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:2956fa300a87@wenatchee-activities
-DTSTAMP:20261225T185513Z
+DTSTAMP:20261226T174930Z
 DTSTART;VALUE=DATE:20270723
 DTEND;VALUE=DATE:20270724
 SUMMARY:Russell Dickerson
@@ -3847,7 +2887,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:4fa285809e06@wenatchee-activities
-DTSTAMP:20261225T185513Z
+DTSTAMP:20261226T174930Z
 DTSTART;VALUE=DATE:20270924
 DTEND;VALUE=DATE:20270925
 SUMMARY:Sawyer Brown
@@ -3861,23 +2901,23 @@ TRIGGER:-P21D
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:b624bb1f8d7d@wenatchee-activities
-DTSTAMP:20261225T185513Z
-DTSTART:20271001T020000Z
-DTEND:20271001T060000Z
-SUMMARY:Megadeth – Outbreak: Vaccination of the Nations
+UID:ea9697738850@wenatchee-activities
+DTSTAMP:20261226T174930Z
+DTSTART;VALUE=DATE:20270930
+DTEND;VALUE=DATE:20271001
+SUMMARY:Megadeth: Vaccination Of The Nations Tour
 LOCATION:Numerica Veterans Arena\, Spokane
-DESCRIPTION:$50.50 – $158.00 Megadeth is bringing their Outbreak: Vaccination of the Nations tour to Spokane at Numerica Veterans Arena on Thursday\, September 30 with Special Guests Anthrax and Kerry King.\nhttps://numericaarena.com/event.php?eventID=1638
-URL:https://numericaarena.com/event.php?eventID=1638
+DESCRIPTION:https://allevents.in/spokane/megadeth-vaccination-of-the-nations-tour/210003827600717
+URL:https://allevents.in/spokane/megadeth-vaccination-of-the-nations-tour/210003827600717
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Get tickets: Megadeth – Outbreak: Vaccination of the Nations
+DESCRIPTION:Get tickets: Megadeth: Vaccination Of The Nations Tour
 TRIGGER:-P21D
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:434fcacf4e83@wenatchee-activities
-DTSTAMP:20261225T185513Z
+DTSTAMP:20261226T174930Z
 DTSTART;VALUE=DATE:20271105
 DTEND;VALUE=DATE:20271106
 SUMMARY:PlanetTyrus Coeur d’Alene \, ID Nov 5th\, 2027
@@ -3892,7 +2932,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:7915d8310510@wenatchee-activities
-DTSTAMP:20261225T185513Z
+DTSTAMP:20261226T174930Z
 DTSTART;VALUE=DATE:20271107
 DTEND;VALUE=DATE:20271108
 SUMMARY:Jimmy Carr | 9:30pm
